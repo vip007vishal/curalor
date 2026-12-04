@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CURALOR — Luxury Beauty Atelier | The Art of Feeling Unmistakably You</title>
+  <meta name="description"
+    content="CURALOR is Bengaluru's exclusive beauty atelier — precision haircuts, radiant skin rituals, bridal artistry and bespoke personal care, elevated to an art form.">
+  <link rel="canonical" href="https://curalor.com/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:title" content="CURALOR — Luxury Beauty Atelier">
+  <meta property="og:description"
+    content="Where beauty becomes art. An exclusive Bengaluru atelier for considered personal care.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://curalor.com/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/index.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="preload" href="assets/audio/entry-sound.wav" as="audio" type="audio/wav">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "CURALOR",
+    "description": "Luxury beauty atelier offering bespoke hair styling, skin rituals, bridal artistry and couture nail care.",
+    "priceRange": "₹₹₹",
+    "telephone": "+919876543210",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Pavilion 4, The Royal Crescent, Lavelle Road",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "Karnataka",
+      "postalCode": "560001",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+</head>
+
+<body class="intro-active">
+  <!-- ═══════════════ CURALOR ENTRY ANIMATION ═══════════════ -->
+  <aside id="curalor-entry-screen" class="curalor-entry-screen" role="dialog" aria-modal="true" aria-label="CURALOR Entry Welcome">
+    <div class="intro-ambient-glow" aria-hidden="true"></div>
+    <div class="intro-vignette" aria-hidden="true"></div>
+
+    <div class="intro-stage">
+      <div class="intro-logo-wrap">
+        <svg class="intro-logo-svg" viewBox="0 0 960 210" preserveAspectRatio="xMidYMid meet" aria-label="CURALOR">
+          <defs>
+            <linearGradient id="introGoldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#C5A85C" />
+              <stop offset="35%" stop-color="#F2E2BA" />
+              <stop offset="70%" stop-color="#C5A85C" />
+              <stop offset="100%" stop-color="#D9C280" />
+            </linearGradient>
+
+            <mask id="introWipeMask">
+              <rect x="0" y="0" width="960" height="210" fill="#000000" />
+              <rect class="intro-mask-wipe" x="0" y="0" width="0" height="210" fill="#ffffff" />
+            </mask>
+          </defs>
+
+          <!-- Radiant glow halo -->
+          <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central" class="intro-svg-glow" aria-hidden="true">CURALOR</text>
+          
+          <!-- Calligraphic handwriting stroke layer -->
+          <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central" class="intro-svg-stroke" aria-hidden="true">CURALOR</text>
+          
+          <!-- Solid luxury ivory/gold fill revealed via wipe mask -->
+          <g mask="url(#introWipeMask)">
+            <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central" class="intro-svg-fill">CURALOR</text>
+          </g>
+
+          <!-- Golden pen-point sparkle -->
+          <circle class="intro-pen-spark" cx="30" cy="105" r="3.5" fill="#F2E2BA" />
+        </svg>
+      </div>
+
+      <div class="intro-sub-wrap">
+        <div class="intro-accent-line" aria-hidden="true"></div>
+        <p class="intro-tagline">The Essence of Timeless Beauty.</p>
+        <p class="intro-pillars">LUXURY &bull; BEAUTY &bull; ELEGANCE</p>
+      </div>
+    </div>
+
+    <!-- Audio controls & Skip with Luxury UI — Sound On by Default -->
+    <button id="intro-sound-btn" class="intro-sound-pill is-playing" aria-label="Toggle entry audio">
+      <div class="sound-icon-box" aria-hidden="true">
+        <svg class="sound-icon-on" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <path class="sound-wave sound-wave-1" d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          <path class="sound-wave sound-wave-2" d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+        <svg class="sound-icon-off" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <line x1="23" y1="9" x2="17" y2="15"></line>
+          <line x1="17" y1="9" x2="23" y2="15"></line>
+        </svg>
+      </div>
+      <span class="intro-sound-label">Sound On</span>
+    </button>
+    <button id="intro-skip-btn" class="intro-skip-pill" aria-label="Skip introduction animation">Skip &#x2715;</button>
+    <audio id="curalor-entry-audio" src="assets/audio/entry-sound.wav" preload="auto" autoplay playsinline></audio>
+    <script>
+      (function() {
+        var a = document.getElementById('curalor-entry-audio');
+        if (!a) return;
+        a.muted = false;
+        a.volume = 1.0;
+        function tryPlay() {
+          if (!a.paused) return;
+          var p = a.play();
+          if (p && typeof p.catch === 'function') {
+            p.catch(function() {});
+          }
+        }
+        tryPlay();
+        ['DOMContentLoaded', 'load', 'pageshow'].forEach(function(ev) {
+          window.addEventListener(ev, tryPlay, { once: true });
+        });
+      })();
+    </script>
+  </aside>
+
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav class="nav" role="navigation" aria-label="Main">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand" aria-label="CURALOR — home">
+        <div class="nav-brand-name">CURALOR.</div>
+        <!--
+        <div class="nav-brand-tag">Beauty Atelier</div>-->
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="bridal.html">Bridal</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="team.html">Our Artists</a>
+        <a href="offers.html">Offers</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a href="booking.html" class="btn btn-primary">Book Appointment</a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="nav-drawer" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="nav-drawer-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="bridal.html">Bridal</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="team.html">Our Artists</a>
+      <a href="offers.html">Offers</a>
+      <a href="booking.html">Book</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQs</a>
+    </div>
+    <div class="nav-drawer-footer">
+      <a href="booking.html" class="btn btn-accent">Reserve Your Session</a>
+      <p class="nav-drawer-contact" data-cfg="phone">+91 98765 43210</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section class="hero" aria-label="Welcome to CURALOR">
+      <div class="hero-bg">
+        <img src="assets/images/hero-main.jpeg"
+          alt="CURALOR luxury beauty atelier — haute couture editorial portrait" loading="eager" fetchpriority="high">
+      </div>
+
+      <!-- Purple glitter particles drifting bottom-right → top-left -->
+      <canvas class="hero-glitter" aria-hidden="true"></canvas>
+
+      <!-- Luxury Glitter Toggle Switch (Minimalist, No Text) -->
+      <button class="hero-glitter-toggle is-active" id="hero-glitter-toggle" aria-label="Toggle glitter particles" aria-pressed="true" title="Toggle glitter particles">
+        <span class="glitter-switch-track" aria-hidden="true">
+          <span class="glitter-switch-thumb">
+            <svg class="glitter-thumb-icon" width="10" height="10" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/>
+            </svg>
+          </span>
+        </span>
+      </button>
+
+      <div class="hero-content">
+        <div class="wrap">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            Beauty Atelier &nbsp;·&nbsp; Personal Care &nbsp;·&nbsp; Artistry
+          </div>
+
+          <h1 class="hero-title">
+            Where Beauty<br><em>Becomes Art.</em>
+          </h1>
+
+          <p class="hero-sub">
+            Discover a more considered approach to beauty, artistry and personal care — designed for the individual who
+            values thoughtful refinement over fleeting trends.
+          </p>
+
+          <div class="hero-btns">
+            <a href="services.html" class="btn btn-primary">Explore Services</a>
+            <a href="booking.html" class="btn btn-ghost">Book an Appointment</a>
+          </div>
+
+          <p class="empty-space">Empty</p>
+
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-num">8+</div>
+              <div class="hero-stat-label">Years of Artistry</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">4,200+</div>
+              <div class="hero-stat-label">Guests Served</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">100%</div>
+              <div class="hero-stat-label">Personalized Care</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="hero-scroll-line"></span>
+        Scroll
+      </div>
+    </section>
+
+    <!-- ═══════════════ BRAND INTRO ═══════════════ -->
+    <section class="sect bg-dark">
+      <div class="wrap">
+        <div class="split">
+          <div class="split-img reveal-left">
+            <img src="assets/images/s5.avif"
+              alt="CURALOR private styling suite interior" loading="lazy">
+            <div class="split-img-accent">
+              <img src="assets/images/s4.avif"
+                alt="CURALOR botanical skin formulation and ritual" loading="lazy">
+            </div>
+          </div>
+
+          <div class="split-body reveal-right">
+            <p class="eyebrow">Our Philosophy</p>
+            <h2>Beauty is personal.<br>So is the experience.</h2>
+            <p style="margin-top:1.4rem; font-size:1.1rem; color:var(--ivory); line-height:1.8;">
+              CURALOR was founded on the belief that personal care should never feel transactional. We blend the
+              intimate discretion of a private atelier with the technical precision of international haute beauty.
+            </p>
+            <p>
+              Every appointment begins with listening — honouring your features, skin sensitivities, personal aesthetic,
+              and lifestyle rhythm to deliver results that feel unmistakably yours.
+            </p>
+            <a href="about.html" class="link-arrow mt-md" style="display:inline-flex;">
+              Discover the CURALOR Story <span class="arr">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ STATS BAR ═══════════════ -->
+    <section aria-label="Atelier credentials">
+      <div class="wrap">
+        <div class="stat-bar stagger">
+          <div class="stat-bar-item">
+            <div class="stat-num">8+</div>
+            <div class="stat-label">Years Established</div>
+          </div>
+          <div class="stat-bar-item">
+            <div class="stat-num">16</div>
+            <div class="stat-label">Bespoke Treatments</div>
+          </div>
+          <div class="stat-bar-item">
+            <div class="stat-num">5</div>
+            <div class="stat-label">Master Specialists</div>
+          </div>
+          <div class="stat-bar-item">
+            <div class="stat-num">98%</div>
+            <div class="stat-label">Returning Guests</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ SIGNATURE SERVICES ═══════════════ -->
+    <section class="sect">
+      <div class="wrap">
+        <div class="sect-head">
+          <p class="eyebrow">The Atelier Menu</p>
+          <h2>Signature Offerings</h2>
+          <p>Each treatment is individually composed — never templated, always tailored to the living canvas before us.
+          </p>
+        </div>
+
+        <div class="cards stagger">
+          <!-- Hair -->
+          <article class="card">
+            <div class="card-media">
+              <span class="card-tag">Hair Artistry</span>
+              <img src="assets/images/s7.avif"
+                alt="Architectural hair design" loading="lazy">
+            </div>
+            <div class="card-body">
+              <p class="eyebrow">Hair Design</p>
+              <h3>Architectural Hair Design</h3>
+              <p>Precision cutting, customised balayage, keratin smoothening and botanical hair spa rituals crafted to
+                your unique texture and lifestyle.</p>
+              <div class="card-foot">
+                <div>
+                  <div class="card-price">₹1,800+</div>
+                  <div class="card-duration">From 45 mins</div>
+                </div>
+                <a href="services.html" class="link-arrow">Explore <span class="arr">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Skin -->
+          <article class="card">
+            <div class="card-media">
+              <span class="card-tag">Skin Rituals</span>
+              <img src="assets/images/s27.avif"
+                alt="Luminescence skin therapy facial" loading="lazy">
+            </div>
+            <div class="card-body">
+              <p class="eyebrow">Skin Therapy</p>
+              <h3>Luminescence Skin Therapy</h3>
+              <p>Hyaluronic hydra-infusion, clinical de-tan, jade stone lymphatic sculpting and restorative peptide
+                masks calibrated to your barrier health.</p>
+              <div class="card-foot">
+                <div>
+                  <div class="card-price">₹3,200+</div>
+                  <div class="card-duration">From 60 mins</div>
+                </div>
+                <a href="services.html" class="link-arrow">Explore <span class="arr">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bridal -->
+          <article class="card">
+            <div class="card-media">
+              <span class="card-tag">Bridal Suite</span>
+              <img src="assets/images/hero5.avif"
+                alt="Bridal masterpiece artistry" loading="lazy">
+            </div>
+            <div class="card-body">
+              <p class="eyebrow">Bridal Artistry</p>
+              <h3>Bridal Master Artistry</h3>
+              <p>Timeless ceremony and reception transformations — airbrush-finish bases, couture hair sculpting,
+                dupatta architecture and a luxury touch-up kit.</p>
+              <div class="card-foot">
+                <div>
+                  <div class="card-price">Consultation</div>
+                  <div class="card-duration">From 120 mins</div>
+                </div>
+                <a href="bridal.html" class="link-arrow">Explore <span class="arr">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Nails -->
+          <article class="card">
+            <div class="card-media">
+              <span class="card-tag">Nail Atelier</span>
+              <img src="assets/images/s35.avif"
+                alt="Haute couture nail artistry" loading="lazy">
+            </div>
+            <div class="card-body">
+              <p class="eyebrow">Nail Care & Art</p>
+              <h3>Haute Nail Couture</h3>
+              <p>Sculpted extensions, chrome finishes, hand-painted botanical motifs, and spa-grade botanical manicure
+                and pedicure rituals.</p>
+              <div class="card-foot">
+                <div>
+                  <div class="card-price">₹2,200+</div>
+                  <div class="card-duration">From 60 mins</div>
+                </div>
+                <a href="services.html" class="link-arrow">Explore <span class="arr">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Makeup -->
+          <article class="card">
+            <div class="card-media">
+              <span class="card-tag">Makeup Artistry</span>
+              <img src="assets/images/hero1.avif"
+                alt="Evening makeup artistry" loading="lazy">
+            </div>
+            <div class="card-body">
+              <p class="eyebrow">Occasion Makeup</p>
+              <h3>Evening Atelier Glamour</h3>
+              <p>Skin-first radiant base, bespoke eye artistry, individual lash curation and long-wear setting mist for
+                galas, shoots and celebrations.</p>
+              <div class="card-foot">
+                <div>
+                  <div class="card-price">₹4,500+</div>
+                  <div class="card-duration">From 75 mins</div>
+                </div>
+                <a href="services.html" class="link-arrow">Explore <span class="arr">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Body -->
+          <article class="card">
+            <div class="card-media">
+              <span class="card-tag">Body Rituals</span>
+              <img src="assets/images/s2.avif"
+                alt="Velvet body polishing ritual" loading="lazy">
+            </div>
+            <div class="card-body">
+              <p class="eyebrow">Grooming & Body</p>
+              <h3>Velvet Body Polishing</h3>
+              <p>Full-body walnut and rosehip exfoliation followed by a warm almond oil hydration seal and aromatherapy
+                hand conditioning.</p>
+              <div class="card-foot">
+                <div>
+                  <div class="card-price">₹4,200+</div>
+                  <div class="card-duration">90 mins</div>
+                </div>
+                <a href="services.html" class="link-arrow">Explore <span class="arr">→</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align:center; margin-top:3rem;" class="reveal">
+          <a href="services.html" class="btn btn-ghost">View Full Services Directory</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ IMAGE BAND ═══════════════ -->
+    <div class="img-band reveal">
+      <img src="assets/images/s16.avif"
+        alt="CURALOR atelier — detail and precision" loading="lazy">
+      <div class="img-band-overlay">
+        <div class="img-band-text">
+          <p class="eyebrow chartreuse" style="margin-bottom:1.2rem;">Meticulous Craft</p>
+          <h2>"Every detail matters."</h2>
+          <p>From sterilised instruments and private suites to organic phyto-cleansers, every element of your session is
+            curated for calm, comfort and precision.</p>
+          <a href="about.html" class="btn btn-ghost">Our Standards</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════ WHY CURALOR ═══════════════ -->
+    <section class="sect bg-dark">
+      <div class="wrap">
+        <div class="sect-head center reveal">
+          <p class="eyebrow">The CURALOR Standard</p>
+          <h2>The Four Pillars of Our Atelier</h2>
+        </div>
+
+        <div class="cards stagger">
+          <div style="background:var(--obsidian); border:1px solid var(--border); padding:2.4rem;">
+            <div
+              style="font-family:var(--font-serif); font-size:3rem; color:var(--chartreuse); line-height:1; margin-bottom:1rem;">
+              01</div>
+            <h3 style="font-size:1.4rem; margin-bottom:0.7rem;">Personalized Attention</h3>
+            <p style="font-size:0.93rem;">Unrushed appointments dedicated solely to understanding your aesthetic goals,
+              scalp health, and skin histology before any treatment begins.</p>
+          </div>
+          <div style="background:var(--obsidian); border:1px solid var(--border); padding:2.4rem;">
+            <div
+              style="font-family:var(--font-serif); font-size:3rem; color:var(--lavender); line-height:1; margin-bottom:1rem;">
+              02</div>
+            <h3 style="font-size:1.4rem; margin-bottom:0.7rem;">Professional Artistry</h3>
+            <p style="font-size:0.93rem;">Masters rigorously trained in contemporary global cutting, dermaceutical care
+              and editorial bridal makeup across India and internationally.</p>
+          </div>
+          <div style="background:var(--obsidian); border:1px solid var(--border); padding:2.4rem;">
+            <div
+              style="font-family:var(--font-serif); font-size:3rem; color:var(--amethyst); line-height:1; margin-bottom:1rem;">
+              03</div>
+            <h3 style="font-size:1.4rem; margin-bottom:0.7rem;">Thoughtful Experience</h3>
+            <p style="font-size:0.93rem;">A tranquil sanctuary with sound-buffered suites, curated herbal teas, and
+              private styling stations shielded from urban commotion.</p>
+          </div>
+          <div style="background:var(--obsidian); border:1px solid var(--border); padding:2.4rem;">
+            <div
+              style="font-family:var(--font-serif); font-size:3rem; color:var(--chartreuse); line-height:1; margin-bottom:1rem;">
+              04</div>
+            <h3 style="font-size:1.4rem; margin-bottom:0.7rem;">Clinical Hygiene</h3>
+            <p style="font-size:0.93rem;">Autoclave-sterilised tools, single-use biodegradable wraps, and sealed
+              hypoallergenic dispensers — unsealed only in the client's presence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ PORTFOLIO PREVIEW ═══════════════ -->
+    <section class="sect">
+      <div class="wrap">
+        <div class="sect-head"
+          style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1.5rem;">
+          <div>
+            <p class="eyebrow">Selected Artistry</p>
+            <h2>Our Visual Portfolio</h2>
+          </div>
+          <a href="gallery.html" class="btn btn-ghost">Explore the Lookbook</a>
+        </div>
+
+        <!-- Editorial asymmetric layout -->
+        <div class="portfolio-asym-grid reveal">
+          <a href="gallery.html" class="portfolio-asym-item item-main"
+            aria-label="Bridal Couture Artistry - View in Lookbook">
+            <img src="assets/images/s36.avif"
+              alt="Regal Indian Bridal Couture Transformation" loading="lazy">
+            <div class="portfolio-asym-overlay">
+              <span class="badge-gold">Bridal Suite</span>
+              <span class="portfolio-asym-title">Regal Heritage Couture</span>
+              <span class="portfolio-asym-link">View Lookbook &rarr;</span>
+            </div>
+          </a>
+          <a href="gallery.html" class="portfolio-asym-item"
+            aria-label="Contemporary Bridal Elegance - View in Lookbook">
+            <img src="assets/images/s18.avif"
+              alt="Contemporary Bridal Elegance" loading="lazy">
+            <div class="portfolio-asym-overlay">
+              <span class="badge-gold">Bridal</span>
+              <span class="portfolio-asym-title">Dewy Contemporary</span>
+            </div>
+          </a>
+          <a href="gallery.html" class="portfolio-asym-item" aria-label="Luminescence Skin Therapy - View in Lookbook">
+            <img src="assets/images/s6.avif"
+              alt="Luminescence Botanical Skin Therapy" loading="lazy">
+            <div class="portfolio-asym-overlay">
+              <span class="badge-gold">Aesthetic Skin</span>
+              <span class="portfolio-asym-title">Hydra Luminescence</span>
+            </div>
+          </a>
+          <a href="gallery.html" class="portfolio-asym-item"
+            aria-label="Editorial Dramatic Evening Makeup - View in Lookbook">
+            <img src="assets/images/s37.avif"
+              alt="Dramatic Evening Makeup Artistry" loading="lazy">
+            <div class="portfolio-asym-overlay">
+              <span class="badge-gold">Makeup</span>
+              <span class="portfolio-asym-title">Haute Gala Glamour</span>
+            </div>
+          </a>
+          <a href="gallery.html" class="portfolio-asym-item"
+            aria-label="Artisan Balayage & French Dimension - View in Lookbook">
+            <img src="assets/images/s32.avif"
+              alt="Artisan Balayage & French Dimension" loading="lazy">
+            <div class="portfolio-asym-overlay">
+              <span class="badge-gold">Hair Atelier</span>
+              <span class="portfolio-asym-title">French Balayage</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ BRIDAL FEATURE ═══════════════ -->
+    <section class="sect bg-plum">
+      <div class="wrap">
+        <div class="split reverse">
+          <div class="split-body reveal-left">
+            <p class="eyebrow">The Bridal Suite</p>
+            <h2>For the moments<br>that become memories.</h2>
+            <p style="margin-top:1.4rem; font-size:1.05rem; line-height:1.8;">
+              CURALOR Bridal is a private appointment exclusively designed for brides, their families, and bridal
+              parties. Every ceremony look is preceded by a comprehensive consultation, a pre-wedding skin preparation
+              ritual, and a full hair and makeup trial.
+            </p>
+            <p>
+              We limit our bridal bookings to ensure undivided creative focus on each celebration.
+            </p>
+            <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:2rem;">
+              <a href="bridal.html" class="btn btn-primary">Explore Bridal Suite</a>
+              <a href="booking.html?service=Bridal+Consultation&category=bridal" class="btn btn-ghost">Request a
+                Trial</a>
+            </div>
+          </div>
+
+          <div class="split-img reveal-right">
+            <img src="assets/images/s34.avif"
+              alt="Exquisite bridal hair and makeup — CURALOR" loading="lazy">
+            <div class="split-img-accent">
+              <img src="assets/images/s3.avif"
+                alt="Bridal veil and jewelry detail" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ ARTISTS ═══════════════ -->
+    <section class="sect bg-dark">
+      <div class="wrap">
+        <div class="sect-head"
+          style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1.5rem;">
+          <div>
+            <p class="eyebrow">The Atelier Collective</p>
+            <h2>The Hands Behind the Artistry</h2>
+          </div>
+          <a href="team.html" class="btn btn-ghost">Meet All Artists</a>
+        </div>
+
+        <div class="team-grid stagger">
+          <div class="team-card">
+            <div class="team-card-img">
+              <img src="assets/images/hero4.avif"
+                alt="Ananya Rao — Creative Hair Director" loading="lazy">
+              <div class="team-card-img-overlay"></div>
+            </div>
+            <div class="team-card-body">
+              <div class="team-card-role">Creative Hair Director</div>
+              <div class="team-card-name">Ananya Rao</div>
+              <div class="team-card-exp">12+ Years · Balayage & Precision Cutting</div>
+              <div class="team-card-tags">
+                <span class="card-tag">Balayage</span>
+                <span class="card-tag">Structural Cuts</span>
+                <span class="card-tag">Colour Chemistry</span>
+              </div>
+              <p class="team-card-bio">Internationally trained in Mumbai and Milan — Ananya's signature is dimensional
+                colour that grows out beautifully over months, never lines.</p>
+              <div class="team-card-foot">
+                <a href="booking.html?service=Architectural+Haircut&artist=Ananya+Rao" class="link-arrow">Book With
+                  Ananya <span class="arr">→</span></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-card-img">
+              <img src="assets/images/s30.avif"
+                alt="Meera Nair — Master Bridal Artist" loading="lazy">
+              <div class="team-card-img-overlay"></div>
+            </div>
+            <div class="team-card-body">
+              <div class="team-card-role">Master Bridal & Occasion Artist</div>
+              <div class="team-card-name">Meera Nair</div>
+              <div class="team-card-exp">10+ Years · Bridal & HD Artistry</div>
+              <div class="team-card-tags">
+                <span class="card-tag">Bridal Artistry</span>
+                <span class="card-tag">Editorial Makeup</span>
+                <span class="card-tag">Veil Draping</span>
+              </div>
+              <p class="team-card-bio">Meera crafts luminous bridal looks that photograph as beautifully as they appear
+                in person — enduring twelve hours of ceremony and celebration.</p>
+              <div class="team-card-foot">
+                <a href="booking.html?service=Bridal+Master+Artistry&artist=Meera+Nair" class="link-arrow">Book With
+                  Meera <span class="arr">→</span></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-card-img">
+              <img src="assets/images/s28.avif"
+                alt="Tara Varma — Senior Aesthetician" loading="lazy">
+              <div class="team-card-img-overlay"></div>
+            </div>
+            <div class="team-card-body">
+              <div class="team-card-role">Lead Aesthetician & Skin Therapist</div>
+              <div class="team-card-name">Tara Varma</div>
+              <div class="team-card-exp">8+ Years · Dermaceutical & Lymphatic</div>
+              <div class="team-card-tags">
+                <span class="card-tag">Dermaceutical</span>
+                <span class="card-tag">Hydra-Infusion</span>
+                <span class="card-tag">Lymphatic Lift</span>
+              </div>
+              <p class="team-card-bio">Tara views skin as a holistic ecosystem. Her peptide infusions and lymphatic
+                sculpting sessions restore radiance and structural tone simultaneously.</p>
+              <div class="team-card-foot">
+                <a href="booking.html?service=Luminescence+Hydra-Infusion+Facial&artist=Tara+Varma"
+                  class="link-arrow">Book With Tara <span class="arr">→</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+    <section class="sect">
+      <div class="wrap">
+        <div class="sect-head center reveal">
+          <p class="eyebrow">Client Reflections</p>
+          <h2>Words from Our Guests</h2>
+        </div>
+
+        <div class="testi-grid stagger">
+          <div class="testi-card">
+            <div class="testi-quote-mark">"</div>
+            <p class="testi-text">"CURALOR completely transformed how I think about hair colouring. Ananya spent 20
+              minutes analyzing my undertones before touching a bowl. The balayage grew out seamlessly for seven
+              months."</p>
+            <div class="testi-author">Priya S.</div>
+            <div class="testi-service">Editorial Balayage · Lavelle Road</div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-quote-mark">"</div>
+            <p class="testi-text">"For my wedding ceremony, Meera ensured my makeup looked like radiant second skin —
+              never a mask. It lasted flawlessly through twelve hours of ceremonies and flash photography."</p>
+            <div class="testi-author">Kavita M.</div>
+            <div class="testi-service">Complete Bridal Experience</div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-quote-mark">"</div>
+            <p class="testi-text">"Tara's hydra-infusion facial was unlike anything I'd experienced — my skin had a
+              lit-from-within quality for nearly two weeks. The private suite and curated music made it genuinely
+              restoring."</p>
+            <div class="testi-author">Shreya K.</div>
+            <div class="testi-service">Luminescence Hydra-Infusion Facial</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ INSTAGRAM ═══════════════ -->
+    <section class="sect bg-dark" style="padding-bottom:2rem;">
+      <div class="wrap">
+        <div class="sect-head center reveal">
+          <p class="eyebrow">Atelier Moments</p>
+          <h2>Follow Our Daily Craft</h2>
+          <p><a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" data-cfg="ig-link"
+              style="color:var(--chartreuse);" data-cfg="ig-handle">@curalor.atelier</a></p>
+        </div>
+
+        <div class="insta-grid reveal">
+          <a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" class="insta-cell"
+            aria-label="Instagram post: Minimal Atelier Sanctuary Suite">
+            <img src="assets/images/s38.avif"
+              alt="Minimal Atelier Sanctuary Suite" loading="lazy">
+            <span class="insta-cell-icon" aria-hidden="true">♡</span>
+          </a>
+          <a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" class="insta-cell"
+            aria-label="Instagram post: Wash Basin Sanctuary Ritual">
+            <img src="assets/images/s21.avif"
+              alt="Wash Basin Sanctuary Ritual" loading="lazy">
+            <span class="insta-cell-icon" aria-hidden="true">♡</span>
+          </a>
+          <a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" class="insta-cell"
+            aria-label="Instagram post: Bridal Veil & Floral Curation">
+            <img src="assets/images/s20.avif"
+              alt="Bridal Veil & Floral Curation" loading="lazy">
+            <span class="insta-cell-icon" aria-hidden="true">♡</span>
+          </a>
+          <a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" class="insta-cell"
+            aria-label="Instagram post: Botanical Skin Mask Ritual">
+            <img src="assets/images/s29.avif"
+              alt="Botanical Skin Mask Ritual" loading="lazy">
+            <span class="insta-cell-icon" aria-hidden="true">♡</span>
+          </a>
+          <a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" class="insta-cell"
+            aria-label="Instagram post: Champagne Gold Artisan Nail Art">
+            <img src="assets/images/s40.avif"
+              alt="Champagne Gold Artisan Nail Art" loading="lazy">
+            <span class="insta-cell-icon" aria-hidden="true">♡</span>
+          </a>
+        </div>
+
+        <div style="text-align:center; margin-top:2rem;">
+          <a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" class="link-arrow"
+            data-cfg="ig-link">
+            Follow <span data-cfg="ig-handle">@curalor.atelier</span> <span class="arr">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ FINAL CTA ═══════════════ -->
+    <div class="cta-band">
+      <div class="wrap wrap-sm">
+        <p class="eyebrow chartreuse" style="justify-content:center; margin-bottom:1.2rem;">Begin Your Experience</p>
+        <h2>Your moment<br>starts here.</h2>
+        <p>Appointments at CURALOR are intentionally spaced to ensure full creative immersion. Reserve your session with
+          our atelier concierge.</p>
+        <div class="cta-btns">
+          <a href="booking.html" class="btn btn-primary">Book Your Appointment</a>
+          <a href="contact.html" class="btn btn-ghost">Contact Concierge</a>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">CURALOR</div>
+          <div class="footer-brand-tag">Luxury Beauty Atelier</div>
+          <p class="footer-brand-desc"
+            style="font-family:var(--font-serif); font-style:italic; font-size:1rem; color:var(--lavender); margin-bottom:1rem;">
+            "The Art of Feeling Unmistakably You."</p>
+          <p class="footer-brand-desc">An exclusive beauty atelier offering considered personal care, certified
+            aesthetics, and couture styling — Bengaluru.</p>
+        </div>
+
+        <div>
+          <div class="footer-col-head">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About CURALOR</a></li>
+            <li><a href="services.html">Services Directory</a></li>
+            <li><a href="bridal.html">Bridal Suite</a></li>
+            <li><a href="gallery.html">Portfolio Lookbook</a></li>
+            <li><a href="team.html">Our Artists</a></li>
+            <li><a href="offers.html">Offers & Packages</a></li>
+            <li><a href="faq.html">FAQs & Policies</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-head">Services</div>
+          <ul class="footer-links">
+            <li><a href="services.html">Architectural Haircut</a></li>
+            <li><a href="services.html">Editorial Balayage</a></li>
+            <li><a href="services.html">Keratin Smoothening</a></li>
+            <li><a href="services.html">Hydra-Infusion Facial</a></li>
+            <li><a href="bridal.html">Bridal Master Artistry</a></li>
+            <li><a href="services.html">Haute Nail Art</a></li>
+            <li><a href="services.html">Velvet Body Polish</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-head">Atelier</div>
+          <div class="footer-info">
+            <div class="footer-info-item">
+              <div class="footer-info-label">Address</div>
+              <span data-cfg="address">Pavilion 4, The Royal Crescent, Lavelle Road, Bengaluru – 560001</span>
+            </div>
+            <div class="footer-info-item">
+              <div class="footer-info-label">Hours</div>
+              <span data-cfg="hours-wd">Tue–Sat: 10:00 AM – 8:00 PM</span><br>
+              <span data-cfg="hours-we">Sun: 11:00 AM – 7:00 PM</span><br>
+              <span data-cfg="hours-cl" style="color:var(--chartreuse);">Mon: Studio Closed</span>
+            </div>
+            <div class="footer-info-item">
+              <div class="footer-info-label">Concierge</div>
+              <a href="tel:+919876543210" data-cfg="phone">+91 98765 43210</a><br>
+              <a href="mailto:concierge@curalor.com" data-cfg="email">concierge@curalor.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span class="js-year">2026</span> CURALOR Beauty Atelier. All rights reserved.</div>
+        <div class="footer-legal">
+          <a href="faq.html">Policies</a>
+          <a href="faq.html">Hygiene Code</a>
+          <a href="contact.html">Directions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="btt" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <!-- CDN Libraries -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- Application Scripts (NO Three.js) -->
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/jquery-interactions.js"></script>
+</body>
+
+</html>

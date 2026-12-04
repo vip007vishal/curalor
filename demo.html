@@ -1,0 +1,3724 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CURALOR — Luxury Beauty Atelier | The Art of Feeling Unmistakably You</title>
+    <meta name="description"
+        content="CURALOR is Bengaluru's exclusive beauty atelier — precision haircuts, radiant skin rituals, bridal artistry and bespoke personal care, elevated to an art form.">
+    <link rel="canonical" href="https://curalor.com/">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta property="og:title" content="CURALOR — Luxury Beauty Atelier">
+    <meta property="og:description"
+        content="Where beauty becomes art. An exclusive Bengaluru atelier for considered personal care.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://curalor.com/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/index.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <style>
+        /* ==========================================================================
+   CURALOR — Luxury Beauty Atelier
+   Master Design System — Premium Editorial
+   ========================================================================== */
+
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cormorant+Infant:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Manrope:wght@300;400;500;600&display=swap');
+
+        /* ─── CSS Custom Properties ─────────────────────────────────────────────── */
+        :root {
+            --obsidian: #0C0A10;
+            --charcoal: #17131D;
+            --plum-dark: #21182B;
+            --plum-mid: #2E1F3E;
+            --amethyst: #7950C8;
+            --amethyst-deep: #51327F;
+            --lavender: #A78AE6;
+            --lavender-pale: #C9B8F0;
+            --chartreuse: #C5A85C;
+            /* Refined champagne gold with subtle chartreuse tone */
+            --chartreuse-bright: #D8BC6E;
+            --gold-subtle: rgba(197, 168, 92, 0.15);
+            --gold-border: rgba(197, 168, 92, 0.35);
+            --ivory: #F3EFF7;
+            --ivory-warm: #EDE8F5;
+            --silver: #BDB5C7;
+            --border: #2F2540;
+            --border-light: #3F3552;
+            --white: #FFFFFF;
+
+            --font-serif: 'Cormorant Garamond', 'Cormorant Infant', Georgia, serif;
+            --font-body: 'DM Sans', 'Manrope', system-ui, sans-serif;
+
+            --max-w: 1380px;
+            --max-w-md: 1060px;
+            --max-w-sm: 760px;
+            --pad-x: clamp(1.5rem, 5vw, 4rem);
+            --h-nav: 88px;
+
+            --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+            --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+            --dur-fast: 0.22s;
+            --dur-mid: 0.48s;
+            --dur-slow: 0.85s;
+
+            --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.35);
+            --shadow-md: 0 8px 32px rgba(0, 0, 0, 0.50);
+            --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.60);
+            --shadow-glow: 0 0 40px rgba(121, 80, 200, 0.18);
+        }
+
+        /* ─── Reset ─────────────────────────────────────────────────────────────── */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+            background: var(--obsidian);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+            scrollbar-width: thin;
+            scrollbar-color: rgb(151, 112, 213) var(--obsidian);
+        }
+
+        /* ─── Luxury Browser Scrollbar (Chrome, Edge, Safari, WebKit) ───────────── */
+        ::-webkit-scrollbar {
+            width: 9px;
+            height: 9px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--obsidian);
+            border-left: 1px solid rgba(151, 112, 213, 0.15);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: rgba(151, 112, 213, 0.45);
+            border-radius: 999px;
+            border: 2px solid var(--obsidian);
+            background-clip: padding-box;
+            transition: background var(--dur-fast), box-shadow var(--dur-fast);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgb(151, 112, 213);
+            box-shadow: 0 0 14px rgba(151, 112, 213, 0.60);
+        }
+
+        ::-webkit-scrollbar-thumb:active {
+            background: #B598E9;
+        }
+
+        ::-webkit-scrollbar-corner {
+            background: var(--obsidian);
+        }
+
+        body {
+            font-family: var(--font-body);
+            font-weight: 400;
+            color: var(--silver);
+            background: var(--obsidian);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+
+        body.menu-open {
+            overflow: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        ul,
+        ol {
+            list-style: none;
+        }
+
+        button,
+        input,
+        select,
+        textarea {
+            font-family: inherit;
+            font-size: inherit;
+        }
+
+        /* ─── Skip Link ─────────────────────────────────────────────────────────── */
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 1.5rem;
+            background: var(--amethyst);
+            color: #fff;
+            padding: 0.75rem 1.5rem;
+            font-size: 0.8rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            z-index: 9999;
+            transition: top 0.2s;
+        }
+
+        .skip-link:focus {
+            top: 1rem;
+        }
+
+        /* ─── Typography ─────────────────────────────────────────────────────────── */
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            font-family: var(--font-serif);
+            font-weight: 400;
+            color: var(--ivory);
+            line-height: 1.1;
+            letter-spacing: -0.01em;
+        }
+
+        h1 {
+            font-size: clamp(3rem, 7vw, 6.5rem);
+            font-weight: 300;
+        }
+
+        h2 {
+            font-size: clamp(2.2rem, 4.5vw, 4rem);
+        }
+
+        h3 {
+            font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+        }
+
+        h4 {
+            font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+        }
+
+        p {
+            line-height: 1.75;
+        }
+
+        /* Eyebrow label */
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-family: var(--font-body);
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.28em;
+            text-transform: uppercase;
+            color: var(--lavender);
+        }
+
+        .eyebrow::before {
+            content: '';
+            display: inline-block;
+            width: 24px;
+            height: 1px;
+            background: var(--chartreuse);
+            flex-shrink: 0;
+        }
+
+        .eyebrow.no-line::before {
+            display: none;
+        }
+
+        .eyebrow.chartreuse {
+            color: var(--chartreuse);
+        }
+
+        .eyebrow.chartreuse::before {
+            background: var(--amethyst);
+        }
+
+        /* ─── Layout ─────────────────────────────────────────────────────────────── */
+        .wrap {
+            width: 100%;
+            max-width: var(--max-w);
+            margin-inline: auto;
+            padding-inline: var(--pad-x);
+            padding-top: 2rem;
+        }
+
+        .wrap-md {
+            max-width: var(--max-w-md);
+        }
+
+        .wrap-sm {
+            max-width: var(--max-w-sm);
+        }
+
+        section.sect {
+            position: relative;
+            padding-bottom: 5rem;
+        }
+
+        section.sect-tight {
+            padding-block: clamp(3rem, 5vw, 5rem);
+        }
+
+        .bg-dark {
+            background: var(--charcoal);
+        }
+
+        .bg-darker {
+            background: var(--obsidian);
+        }
+
+        .bg-plum {
+            background: var(--plum-dark);
+        }
+
+        .rule {
+            width: 100%;
+            height: 1px;
+            background: var(--border);
+        }
+
+        /* ─── Buttons ────────────────────────────────────────────────────────────── */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            padding: 1rem 2.4rem;
+            font-family: var(--font-body);
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            border: 1px solid transparent;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: all var(--dur-mid) var(--ease-out);
+            white-space: nowrap;
+            line-height: 1;
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity var(--dur-mid);
+        }
+
+        /* Primary */
+        .btn-primary {
+            background: var(--amethyst);
+            color: #fff;
+            border-color: var(--amethyst);
+        }
+
+        .btn-primary:hover {
+            background: transparent;
+            color: var(--lavender);
+            border-color: var(--lavender);
+            box-shadow: var(--shadow-glow);
+        }
+
+        /* Ghost / Outline */
+        .btn-ghost {
+            background: transparent;
+            color: var(--ivory);
+            border-color: rgba(243, 239, 247, 0.35);
+        }
+
+        .btn-ghost:hover {
+            border-color: var(--lavender);
+            color: var(--lavender);
+        }
+
+        /* Accent */
+        .btn-accent {
+            background: var(--chartreuse);
+            color: var(--obsidian);
+            border-color: var(--chartreuse);
+            font-weight: 700;
+        }
+
+        .btn-accent:hover {
+            background: var(--chartreuse-bright);
+            box-shadow: 0 0 28px rgba(197, 168, 92, 0.35);
+        }
+
+        /* Text link */
+        .link-arrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.76rem;
+            font-weight: 600;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--lavender);
+            border-bottom: 1px solid transparent;
+            padding-bottom: 2px;
+            transition: gap var(--dur-fast), border-color var(--dur-fast), color var(--dur-fast);
+        }
+
+        .link-arrow:hover {
+            gap: 0.9rem;
+            border-bottom-color: var(--chartreuse);
+            color: var(--ivory);
+        }
+
+        .link-arrow .arr {
+            font-style: normal;
+            transition: transform var(--dur-fast);
+        }
+
+        .link-arrow:hover .arr {
+            transform: translateX(4px);
+        }
+
+        /* ─── Navigation ─────────────────────────────────────────────────────────── */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 200;
+            height: var(--h-nav);
+            display: flex;
+            align-items: center;
+            transition: background var(--dur-mid), height var(--dur-mid) var(--ease-out), border-color var(--dur-mid);
+            border-bottom: 1px solid transparent;
+        }
+
+        .nav.scrolled {
+            background: rgba(12, 10, 16, 0.96);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            height: 72px;
+            border-bottom-color: var(--border);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .nav-inner {
+            width: 100%;
+            max-width: var(--max-w);
+            margin-inline: auto;
+            padding-inline: var(--pad-x);
+            display: grid;
+            grid-template-columns: auto 1fr auto;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        /* Brand */
+        .nav-brand {
+            flex-shrink: 0;
+        }
+
+        .nav-brand-name {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            font-weight: 400;
+            letter-spacing: 0.3em;
+            color: var(--ivory);
+            line-height: 1;
+        }
+
+        .nav-brand-tag {
+            font-size: 0.52rem;
+            letter-spacing: 0.38em;
+            text-transform: uppercase;
+            color: var(--lavender);
+            margin-top: 5px;
+            font-weight: 500;
+        }
+
+        /* Desktop links */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: clamp(1.2rem, 2vw, 2.2rem);
+        }
+
+        .nav-links a {
+            font-size: 0.76rem;
+            font-weight: 500;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--silver);
+            position: relative;
+            padding-bottom: 4px;
+            transition: color var(--dur-fast);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--chartreuse);
+            transition: width var(--dur-mid) var(--ease-out);
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--ivory);
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        /* Nav CTA */
+        .nav-cta {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .nav-cta .btn {
+            padding: 0.7rem 1.6rem;
+            font-size: 0.72rem;
+        }
+
+        /* Hamburger */
+        .nav-toggle {
+            display: none;
+            width: 44px;
+            height: 44px;
+            background: transparent;
+            border: 1px solid var(--border);
+            cursor: pointer;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            transition: border-color var(--dur-fast);
+        }
+
+        .nav-toggle:hover {
+            border-color: var(--lavender);
+        }
+
+        .nav-toggle span {
+            display: block;
+            width: 22px;
+            height: 1px;
+            background: var(--ivory);
+            transition: transform var(--dur-mid) var(--ease-out), opacity var(--dur-fast), background var(--dur-fast);
+        }
+
+        .nav-toggle.open span:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+            background: var(--chartreuse);
+        }
+
+        .nav-toggle.open span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .nav-toggle.open span:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+            background: var(--chartreuse);
+        }
+
+        /* Mobile drawer */
+        .nav-drawer {
+            position: fixed;
+            inset: 0;
+            z-index: 199;
+            background: rgba(12, 10, 16, 0.99);
+            backdrop-filter: blur(24px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity var(--dur-mid) var(--ease-out), visibility var(--dur-mid);
+        }
+
+        .nav-drawer.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .nav-drawer-links {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.6rem;
+            margin-bottom: 3rem;
+        }
+
+        .nav-drawer-links a {
+            font-family: var(--font-serif);
+            font-size: clamp(1.8rem, 6vw, 3rem);
+            font-weight: 300;
+            color: var(--ivory);
+            letter-spacing: 0.06em;
+            transition: color var(--dur-fast);
+        }
+
+        .nav-drawer-links a:hover,
+        .nav-drawer-links a.active {
+            color: var(--chartreuse);
+        }
+
+        .nav-drawer-footer {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .nav-drawer-contact {
+            font-size: 0.8rem;
+            letter-spacing: 0.12em;
+            color: var(--lavender);
+        }
+
+        /* ─── Hero — Full‑screen cinematic ──────────────────────────────────────── */
+        .hero {
+            position: relative;
+            min-height: 100svh;
+            display: grid;
+            grid-template-columns: 1fr;
+            overflow: hidden;
+            background: var(--obsidian);
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+
+        .hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            transition: transform 8s ease;
+        }
+
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(105deg, rgba(12, 10, 16, 0.88) 0%, rgba(12, 10, 16, 0.55) 55%, rgba(12, 10, 16, 0.25) 100%),
+                linear-gradient(0deg, rgba(12, 10, 16, 0.80) 0%, transparent 45%);
+        }
+
+        /* ─── Hero Purple Glitter Layer ─────────────────────────────────────────── */
+        .hero-glitter {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            /* above .hero-bg (0), below .hero-content (2) */
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            /* never blocks clicks on buttons/links */
+            mix-blend-mode: screen;
+            /* makes the purple particles glow on dark art */
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .hero-glitter {
+                opacity: 0.55;
+            }
+
+            /* JS freezes the frame instead of animating */
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            min-height: 100svh;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding-bottom: clamp(3.5rem, 7vw, 2rem);
+            padding-top: var(--h-nav);
+        }
+
+        .hero-content .wrap {
+            width: 100%;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 0.7rem;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--chartreuse);
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            margin-top: 1.9rem;
+        }
+
+        .hero-badge-dot {
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: var(--chartreuse);
+            box-shadow: 0 0 10px var(--chartreuse);
+            animation: pulse 2.5s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                box-shadow: 0 0 6px var(--chartreuse);
+            }
+
+            50% {
+                box-shadow: 0 0 18px var(--chartreuse);
+            }
+        }
+
+        .hero-title {
+            font-family: var(--font-serif);
+            font-size: clamp(3.5rem, 8.5vw, 8rem);
+            font-weight: 300;
+            color: var(--ivory);
+            line-height: 1.0;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.8rem;
+            max-width: 900px;
+        }
+
+        .hero-title em {
+            font-style: italic;
+            color: var(--lavender-pale);
+        }
+
+        .hero-sub {
+            font-size: clamp(1rem, 1.5vw, 1.2rem);
+            color: var(--silver);
+            line-height: 1.7;
+            max-width: 520px;
+            margin-bottom: 2.8rem;
+        }
+
+        .empty-space {
+            position: relative;
+            top: 0rem;
+            margin-top: 0rem;
+            left: 70rem;
+            height: 2rem;
+            color: #5500ff00;
+        }
+
+        .hero-btns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 3.5rem;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 3rem;
+            padding-top: 2.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+
+
+        .hero-stat-num {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            color: var(--ivory);
+            font-weight: 300;
+            line-height: 1;
+        }
+
+        .hero-stat-label {
+            font-size: 0.68rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--lavender);
+            margin-top: 4px;
+        }
+
+        /* Scroll indicator */
+        .hero-scroll {
+            position: absolute;
+            bottom: 3rem;
+            right: var(--pad-x);
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            writing-mode: vertical-rl;
+            font-size: 0.65rem;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--lavender);
+        }
+
+        .hero-scroll-line {
+            width: 1px;
+            height: 60px;
+            background: linear-gradient(to bottom, transparent, var(--lavender));
+            animation: scrollLine 2s ease-in-out infinite;
+        }
+
+        @keyframes scrollLine {
+            0% {
+                transform: scaleY(0);
+                transform-origin: top;
+            }
+
+            50% {
+                transform: scaleY(1);
+                transform-origin: top;
+            }
+
+            100% {
+                transform: scaleY(0);
+                transform-origin: bottom;
+            }
+        }
+
+        /* ─── Split / Two-column editorial ──────────────────────────────────────── */
+        .split {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(2rem, 4vw, 5rem);
+            align-items: center;
+        }
+
+        .split.reverse {
+            direction: rtl;
+        }
+
+        .split.reverse>* {
+            direction: ltr;
+        }
+
+        .split-img {
+            position: relative;
+            overflow: hidden;
+            background: var(--plum-dark);
+        }
+
+        .split-img::before {
+            content: '';
+            position: absolute;
+            inset: 12px;
+            border: 1px solid rgba(167, 138, 230, 0.2);
+            z-index: 2;
+            pointer-events: none;
+            transition: inset var(--dur-slow) var(--ease-out), border-color var(--dur-slow);
+        }
+
+        .split-img:hover::before {
+            inset: 6px;
+            border-color: rgba(167, 138, 230, 0.4);
+        }
+
+        .split-img img {
+            width: 100%;
+            aspect-ratio: 3/4;
+            object-fit: cover;
+            transition: transform var(--dur-slow) var(--ease-out);
+        }
+
+        .split-img:hover img {
+            transform: scale(1.04);
+        }
+
+        .split-img-accent {
+            position: absolute;
+            bottom: -1.5rem;
+            right: -1.5rem;
+            width: 55%;
+            aspect-ratio: 4/3;
+            overflow: hidden;
+            border: 3px solid var(--obsidian);
+            z-index: 3;
+        }
+
+        .split-img-accent img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .split-body {
+            max-width: 580px;
+        }
+
+        .split-body .eyebrow {
+            margin-bottom: 1.4rem;
+        }
+
+        .split-body h2 {
+            margin-bottom: 1.4rem;
+        }
+
+        .split-body p {
+            margin-bottom: 1.2rem;
+        }
+
+        /* ─── Stat bar ──────────────────────────────────────────────────────────── */
+        .stat-bar {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border: 1px solid var(--border);
+        }
+
+        .stat-bar-item {
+            padding: 2.8rem 2.2rem;
+            border-right: 1px solid var(--border);
+            transition: background var(--dur-mid);
+        }
+
+        .stat-bar-item:last-child {
+            border-right: none;
+        }
+
+        .stat-bar-item:hover {
+            background: var(--plum-dark);
+        }
+
+        .stat-num {
+            font-family: var(--font-serif);
+            font-size: clamp(2.4rem, 4vw, 3.8rem);
+            font-weight: 300;
+            color: var(--ivory);
+            line-height: 1;
+            margin-bottom: 0.4rem;
+        }
+
+        .stat-label {
+            font-size: 0.72rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--lavender);
+        }
+
+        /* ─── Section header ─────────────────────────────────────────────────────── */
+        .sect-head {
+            margin-bottom: clamp(2.8rem, 5vw, 4.5rem);
+        }
+
+        .sect-head.center {
+            text-align: center;
+        }
+
+        .sect-head.center .eyebrow {
+            justify-content: center;
+        }
+
+        .sect-head h2 {
+            margin-top: 1rem;
+        }
+
+        .sect-head p {
+            margin-top: 1rem;
+            max-width: 600px;
+        }
+
+        .sect-head.center p {
+            margin-inline: auto;
+        }
+
+        /* ─── Cards — Service ────────────────────────────────────────────────────── */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .card {
+            background: var(--charcoal);
+            border: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            transition: border-color var(--dur-mid), transform var(--dur-mid) var(--ease-out), box-shadow var(--dur-mid);
+            cursor: default;
+        }
+
+        .card:hover {
+            border-color: var(--border-light);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .card-media {
+            position: relative;
+            overflow: hidden;
+            background: var(--plum-dark);
+        }
+
+        .card-media img {
+            width: 100%;
+            aspect-ratio: 16/10;
+            object-fit: cover;
+            transition: transform var(--dur-slow) var(--ease-out);
+        }
+
+        .card:hover .card-media img {
+            transform: scale(1.05);
+        }
+
+        .card-tag {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            background: rgba(12, 10, 16, 0.88);
+            backdrop-filter: blur(8px);
+            padding: 4px 12px;
+            font-size: 0.65rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--chartreuse);
+            border: 1px solid var(--border);
+        }
+
+        .card-body {
+            padding: 1.8rem 2rem;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .card-body .eyebrow {
+            margin-bottom: 0.6rem;
+            font-size: 0.65rem;
+        }
+
+        .card-body h3 {
+            margin-bottom: 0.6rem;
+            font-size: 1.4rem;
+        }
+
+        .card-body p {
+            font-size: 0.92rem;
+            line-height: 1.7;
+            color: var(--silver);
+            flex: 1;
+            margin-bottom: 1.5rem;
+        }
+
+        .card-foot {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 1.2rem;
+            border-top: 1px solid var(--border);
+            margin-top: auto;
+        }
+
+        .card-price {
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            color: var(--ivory);
+        }
+
+        .card-duration {
+            font-size: 0.7rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--lavender);
+        }
+
+        /* ─── Masonry‑style Gallery ──────────────────────────────────────────────── */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            background: var(--plum-dark);
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform var(--dur-slow) var(--ease-out), filter var(--dur-slow);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.06);
+            filter: brightness(0.7);
+        }
+
+        .gallery-item .gallery-item-info {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(0deg, rgba(12, 10, 16, 0.9) 0%, transparent 55%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 1.5rem;
+            opacity: 0;
+            transition: opacity var(--dur-mid);
+        }
+
+        .gallery-item:hover .gallery-item-info {
+            opacity: 1;
+        }
+
+        .gallery-item-cat {
+            font-size: 0.65rem;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--chartreuse);
+            margin-bottom: 0.3rem;
+        }
+
+        .gallery-item-title {
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            color: var(--ivory);
+        }
+
+        /* Portrait / landscape ratios */
+        .gallery-item.tall img {
+            aspect-ratio: 3/4;
+        }
+
+        .gallery-item.standard img {
+            aspect-ratio: 4/5;
+        }
+
+        .gallery-item.wide img {
+            aspect-ratio: 16/10;
+        }
+
+        .gallery-item.square img {
+            aspect-ratio: 1/1;
+        }
+
+        /* ─── Asymmetric Portfolio Preview (Homepage) ────────────────────────────── */
+        .portfolio-asym-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            grid-template-rows: repeat(2, 230px);
+            gap: 1.25rem;
+        }
+
+        .portfolio-asym-item {
+            position: relative;
+            overflow: hidden;
+            display: block;
+            background: var(--plum-dark);
+            border: 1px solid rgba(197, 168, 92, 0.16);
+            transition: border-color var(--dur-mid), box-shadow var(--dur-mid), transform var(--dur-mid);
+        }
+
+        .portfolio-asym-item:hover {
+            border-color: rgba(197, 168, 92, 0.5);
+            box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+        }
+
+        .portfolio-asym-item.item-main {
+            grid-row: span 2;
+        }
+
+        .portfolio-asym-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.8s cubic-bezier(0.2, 0, 0.2, 1), filter var(--dur-mid);
+        }
+
+        .portfolio-asym-item:hover img {
+            transform: scale(1.05);
+            filter: brightness(0.72);
+        }
+
+        .portfolio-asym-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 1.5rem;
+            background: linear-gradient(0deg, rgba(13, 10, 16, 0.92) 0%, rgba(13, 10, 16, 0.25) 55%, transparent 100%);
+            opacity: 0.88;
+            transition: opacity var(--dur-mid);
+        }
+
+        .portfolio-asym-item:hover .portfolio-asym-overlay {
+            opacity: 1;
+        }
+
+        .portfolio-asym-overlay .badge-gold {
+            margin-bottom: 0.4rem;
+            align-self: flex-start;
+        }
+
+        .portfolio-asym-title {
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-weight: 500;
+            color: var(--ivory);
+            letter-spacing: 0.02em;
+            margin-bottom: 0.2rem;
+        }
+
+        .portfolio-asym-item.item-main .portfolio-asym-title {
+            font-size: 1.6rem;
+        }
+
+        .portfolio-asym-link {
+            font-size: 0.75rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--chartreuse);
+            font-weight: 500;
+        }
+
+        /* ─── Lightbox ───────────────────────────────────────────────────────────── */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 500;
+            background: rgba(12, 10, 16, 0.98);
+            backdrop-filter: blur(28px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity var(--dur-mid), visibility var(--dur-mid);
+        }
+
+        .lightbox.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .lightbox-wrap {
+            position: relative;
+            max-width: 1000px;
+            max-height: 88vh;
+            width: 100%;
+        }
+
+        .lightbox-wrap img {
+            max-height: 72vh;
+            width: auto;
+            max-width: 100%;
+            margin-inline: auto;
+            border: 1px solid var(--border);
+        }
+
+        .lightbox-caption {
+            margin-top: 1.2rem;
+            text-align: center;
+        }
+
+        .lightbox-caption-title {
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            color: var(--ivory);
+        }
+
+        .lightbox-caption-sub {
+            font-size: 0.8rem;
+            color: var(--lavender);
+            margin-top: 2px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -3.5rem;
+            right: 0;
+            background: none;
+            border: none;
+            color: var(--ivory);
+            font-size: 2rem;
+            cursor: pointer;
+            line-height: 1;
+            transition: color var(--dur-fast);
+        }
+
+        .lightbox-close:hover {
+            color: var(--chartreuse);
+        }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(33, 24, 43, 0.7);
+            border: 1px solid var(--border);
+            color: var(--ivory);
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 1.4rem;
+            transition: background var(--dur-fast), border-color var(--dur-fast);
+        }
+
+        .lightbox-nav:hover {
+            background: var(--amethyst);
+            border-color: var(--amethyst);
+        }
+
+        .lightbox-prev {
+            left: -70px;
+        }
+
+        .lightbox-next {
+            right: -70px;
+        }
+
+        /* ─── Filter Bar ─────────────────────────────────────────────────────────── */
+        .filter-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-bottom: 3rem;
+        }
+
+        .filter-btn {
+            background: transparent;
+            border: 1px solid var(--border);
+            color: var(--silver);
+            padding: 0.55rem 1.4rem;
+            font-size: 0.72rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all var(--dur-fast);
+            font-family: var(--font-body);
+        }
+
+        .filter-btn:hover {
+            border-color: var(--lavender);
+            color: var(--ivory);
+        }
+
+        .filter-btn.active {
+            background: var(--amethyst);
+            border-color: var(--amethyst);
+            color: #fff;
+        }
+
+        /* ─── Search ─────────────────────────────────────────────────────────────── */
+        .search-wrap {
+            position: relative;
+            max-width: 480px;
+            margin: 0 auto 2rem;
+        }
+
+        .search-input {
+            width: 100%;
+            background: var(--charcoal);
+            border: 1px solid var(--border);
+            color: var(--ivory);
+            padding: 0.9rem 1.2rem 0.9rem 3rem;
+            font-size: 0.9rem;
+            transition: border-color var(--dur-fast);
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--lavender);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--lavender);
+            pointer-events: none;
+        }
+
+        /* ─── Accordion ──────────────────────────────────────────────────────────── */
+        .accord {
+            border-top: 1px solid var(--border);
+        }
+
+        .accord-item {
+            border-bottom: 1px solid var(--border);
+        }
+
+        .accord-btn {
+            width: 100%;
+            background: none;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.8rem 0;
+            cursor: pointer;
+            color: var(--ivory);
+            text-align: left;
+            gap: 1rem;
+            transition: color var(--dur-fast);
+        }
+
+        .accord-btn:hover {
+            color: var(--lavender);
+        }
+
+        .accord-title {
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+        }
+
+        .accord-icon {
+            width: 32px;
+            height: 32px;
+            border: 1px solid var(--border);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: var(--lavender);
+            flex-shrink: 0;
+            transition: transform var(--dur-mid) var(--ease-out), border-color var(--dur-fast), color var(--dur-fast);
+        }
+
+        .accord-item.open .accord-icon {
+            transform: rotate(45deg);
+            border-color: var(--chartreuse);
+            color: var(--chartreuse);
+        }
+
+        .accord-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s var(--ease-out), padding-bottom 0.4s;
+            color: var(--silver);
+            font-size: 0.97rem;
+            line-height: 1.8;
+            padding-bottom: 0;
+        }
+
+        .accord-item.open .accord-body {
+            max-height: 600px;
+            padding-bottom: 1.8rem;
+        }
+
+        /* ─── Forms ──────────────────────────────────────────────────────────────── */
+        .form-field {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.72rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--ivory);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .form-control {
+            width: 100%;
+            background: var(--charcoal);
+            border: 1px solid var(--border);
+            color: var(--ivory);
+            padding: 0.9rem 1.2rem;
+            font-size: 0.95rem;
+            transition: border-color var(--dur-fast), background var(--dur-fast);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--amethyst);
+            background: rgba(33, 24, 43, 0.5);
+        }
+
+        .form-control::placeholder {
+            color: rgba(189, 181, 199, 0.4);
+        }
+
+        .form-select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath fill='%23A78AE6' d='M5 6L0 0h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1.2rem center;
+            cursor: pointer;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.4rem;
+        }
+
+        .form-error {
+            font-size: 0.75rem;
+            color: #f06;
+            margin-top: 0.3rem;
+            display: none;
+        }
+
+        .form-field.has-error .form-control {
+            border-color: #f06;
+        }
+
+        .form-field.has-error .form-error {
+            display: block;
+        }
+
+        .form-check {
+            display: flex;
+            gap: 0.8rem;
+            align-items: flex-start;
+            font-size: 0.88rem;
+            cursor: pointer;
+        }
+
+        .form-check input {
+            accent-color: var(--amethyst);
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+        .form-msg {
+            padding: 1.8rem;
+            background: var(--plum-dark);
+            border: 1px solid var(--amethyst);
+            display: none;
+            margin-bottom: 2rem;
+        }
+
+        .form-msg.show {
+            display: block;
+        }
+
+        /* ─── Testimonials ───────────────────────────────────────────────────────── */
+        .testi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .testi-card {
+            background: var(--charcoal);
+            border: 1px solid var(--border);
+            padding: 2.4rem;
+            position: relative;
+            transition: border-color var(--dur-mid), transform var(--dur-mid) var(--ease-out);
+        }
+
+        .testi-card:hover {
+            border-color: var(--border-light);
+            transform: translateY(-4px);
+        }
+
+        .testi-quote-mark {
+            font-family: var(--font-serif);
+            font-size: 5rem;
+            line-height: 0.8;
+            color: var(--amethyst);
+            opacity: 0.3;
+            position: absolute;
+            top: 1.5rem;
+            left: 2rem;
+            pointer-events: none;
+        }
+
+        .testi-text {
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--ivory);
+            line-height: 1.7;
+            margin-bottom: 1.8rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testi-author {
+            font-size: 0.72rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--chartreuse);
+        }
+
+        .testi-service {
+            font-size: 0.8rem;
+            color: var(--lavender);
+            margin-top: 4px;
+        }
+
+        /* ─── Team cards ─────────────────────────────────────────────────────────── */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2.2rem;
+        }
+
+        .team-card {
+            background: var(--charcoal);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            transition: border-color var(--dur-mid), transform var(--dur-mid) var(--ease-out), box-shadow var(--dur-mid);
+        }
+
+        .team-card:hover {
+            border-color: var(--border-light);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .team-card-img {
+            aspect-ratio: 3/4;
+            overflow: hidden;
+            position: relative;
+            background: var(--plum-dark);
+        }
+
+        .team-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--dur-slow) var(--ease-out);
+        }
+
+        .team-card:hover .team-card-img img {
+            transform: scale(1.05);
+        }
+
+        .team-card-body {
+            padding: 1.8rem;
+        }
+
+        .team-card-role {
+            font-size: 0.65rem;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--chartreuse);
+            margin-bottom: 0.5rem;
+        }
+
+        .team-card-name {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            color: var(--ivory);
+            margin-bottom: 0.6rem;
+        }
+
+        .team-card-exp {
+            font-size: 0.78rem;
+            color: var(--lavender);
+            letter-spacing: 0.1em;
+            margin-bottom: 1rem;
+        }
+
+        .team-card-bio {
+            font-size: 0.9rem;
+            line-height: 1.7;
+            margin-bottom: 1.4rem;
+        }
+
+        /* ─── Bridal packages ────────────────────────────────────────────────────── */
+        .pkg-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0;
+            border: 1px solid var(--border);
+        }
+
+        .pkg-card {
+            padding: 3rem 2.5rem;
+            border-right: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            transition: background var(--dur-mid);
+        }
+
+        .pkg-card:last-child {
+            border-right: none;
+        }
+
+        .pkg-card.featured {
+            background: var(--plum-mid);
+            border: 1px solid var(--gold-border);
+            position: relative;
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+        }
+
+        .pkg-card.featured::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--chartreuse), transparent);
+        }
+
+        .pkg-tag {
+            font-size: 0.65rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--chartreuse);
+            margin-bottom: 0.8rem;
+        }
+
+        .pkg-name {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            color: var(--ivory);
+            margin-bottom: 0.6rem;
+        }
+
+        .pkg-desc {
+            font-size: 0.9rem;
+            line-height: 1.7;
+            margin-bottom: 2rem;
+        }
+
+        .pkg-price {
+            font-family: var(--font-serif);
+            font-size: 2.2rem;
+            color: var(--ivory);
+            font-weight: 300;
+        }
+
+        .pkg-price-note {
+            font-size: 0.75rem;
+            color: var(--lavender);
+            margin-top: 4px;
+            margin-bottom: 2rem;
+        }
+
+        .pkg-includes {
+            margin-bottom: 2rem;
+        }
+
+        .pkg-item {
+            display: flex;
+            gap: 0.7rem;
+            align-items: flex-start;
+            font-size: 0.88rem;
+            line-height: 1.6;
+            margin-bottom: 0.7rem;
+        }
+
+        .pkg-item::before {
+            content: '—';
+            color: var(--chartreuse);
+            flex-shrink: 0;
+        }
+
+        .pkg-cta {
+            margin-top: auto;
+        }
+
+        /* ─── Full‑width CTA band ────────────────────────────────────────────────── */
+        .cta-band {
+            padding-block: clamp(4rem, 7vw, 7rem);
+            text-align: center;
+            background: var(--plum-dark);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-band::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(121, 80, 200, 0.12) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .cta-band h2 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .cta-band p {
+            max-width: 540px;
+            margin: 0 auto 2.5rem;
+            position: relative;
+        }
+
+        .cta-btns {
+            display: flex;
+            justify-content: center;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+            position: relative;
+        }
+
+        /* ─── Large immersive image band ─────────────────────────────────────────── */
+        .img-band {
+            position: relative;
+            overflow: hidden;
+            height: clamp(320px, 45vw, 600px);
+        }
+
+        .img-band img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 35%;
+            transition: transform 0.8s ease;
+        }
+
+        .img-band:hover img {
+            transform: scale(1.03);
+        }
+
+        .img-band-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(12, 10, 16, 0.75) 0%, rgba(12, 10, 16, 0.2) 100%);
+            display: flex;
+            align-items: center;
+            padding-inline: var(--pad-x);
+        }
+
+        .img-band-text {
+            max-width: 620px;
+        }
+
+        .img-band-text h2 {
+            font-size: clamp(2rem, 4.5vw, 4rem);
+            margin-bottom: 1rem;
+        }
+
+        .img-band-text p {
+            font-size: 1.1rem;
+            color: var(--ivory);
+            opacity: 0.85;
+            margin-bottom: 2rem;
+        }
+
+        /* ─── Instagram grid ─────────────────────────────────────────────────────── */
+        .insta-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 0.6rem;
+        }
+
+        .insta-cell {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 1;
+            background: var(--plum-dark);
+        }
+
+        .insta-cell img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--dur-slow) var(--ease-out), filter var(--dur-slow);
+        }
+
+        .insta-cell:hover img {
+            transform: scale(1.08);
+            filter: brightness(0.65);
+        }
+
+        .insta-cell-icon {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            font-size: 2rem;
+            color: #fff;
+            transition: opacity var(--dur-mid);
+        }
+
+        .insta-cell:hover .insta-cell-icon {
+            opacity: 1;
+        }
+
+        /* ─── Footer ─────────────────────────────────────────────────────────────── */
+        .footer {
+            background: var(--charcoal);
+            border-top: 1px solid var(--border);
+            padding-top: clamp(4rem, 7vw, 6rem);
+            padding-bottom: 2.5rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.8fr 1fr 1fr 1.4fr;
+            gap: clamp(2rem, 4vw, 4rem);
+            margin-bottom: 4rem;
+        }
+
+        .footer-brand-name {
+            font-family: var(--font-serif);
+            font-size: 2.2rem;
+            letter-spacing: 0.25em;
+            color: var(--ivory);
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-brand-tag {
+            font-size: 0.6rem;
+            letter-spacing: 0.32em;
+            text-transform: uppercase;
+            color: var(--lavender);
+            margin-bottom: 1.4rem;
+        }
+
+        .footer-brand-desc {
+            font-size: 0.88rem;
+            max-width: 300px;
+            line-height: 1.75;
+        }
+
+        .footer-col-head {
+            font-size: 0.68rem;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            color: var(--chartreuse);
+            font-weight: 600;
+            margin-bottom: 1.4rem;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+        }
+
+        .footer-links a {
+            font-size: 0.88rem;
+            color: var(--silver);
+            transition: color var(--dur-fast), padding-left var(--dur-fast);
+        }
+
+        .footer-links a:hover {
+            color: var(--ivory);
+            padding-left: 4px;
+        }
+
+        .footer-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .footer-info-item {
+            font-size: 0.88rem;
+        }
+
+        .footer-info-label {
+            font-size: 0.65rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--lavender);
+            margin-bottom: 3px;
+        }
+
+        .footer-info-item a {
+            color: var(--silver);
+            transition: color var(--dur-fast);
+        }
+
+        .footer-info-item a:hover {
+            color: var(--ivory);
+        }
+
+        .footer-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+            font-size: 0.78rem;
+            color: rgba(189, 181, 199, 0.6);
+        }
+
+        .footer-legal {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-legal a {
+            transition: color var(--dur-fast);
+        }
+
+        .footer-legal a:hover {
+            color: var(--ivory);
+        }
+
+        /* ─── Back to top ────────────────────────────────────────────────────────── */
+        .btt {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 48px;
+            height: 48px;
+            background: var(--plum-dark);
+            border: 1px solid var(--border);
+            color: var(--ivory);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 100;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity var(--dur-mid), visibility var(--dur-mid), background var(--dur-fast), transform var(--dur-fast);
+        }
+
+        .btt.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .btt:hover {
+            background: var(--amethyst);
+            transform: translateY(-4px);
+        }
+
+        /* ─── Page hero (sub‑pages) ──────────────────────────────────────────────── */
+        .page-hero {
+            padding-top: calc(var(--h-nav) + 4.5rem);
+            padding-bottom: 4.5rem;
+            background: var(--obsidian);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 55%;
+            height: 100%;
+            background: radial-gradient(ellipse at 80% 30%, rgba(121, 80, 200, 0.12) 0%, rgba(197, 168, 92, 0.05) 45%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .page-hero-inner {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: clamp(2.5rem, 5vw, 5rem);
+            align-items: center;
+        }
+
+        .page-hero-body .eyebrow {
+            margin-bottom: 1.25rem;
+        }
+
+        .page-hero-body h1 {
+            font-size: clamp(2.8rem, 5.5vw, 5.2rem);
+            margin-bottom: 1.25rem;
+            line-height: 1.08;
+        }
+
+        .page-hero-body p {
+            font-size: 1.12rem;
+            color: var(--ivory);
+            line-height: 1.75;
+            max-width: 520px;
+        }
+
+        .page-hero-sub {
+            font-size: 1.12rem;
+            color: var(--silver);
+            line-height: 1.8;
+            max-width: 520px;
+            margin: 1.25rem 0 2rem;
+        }
+
+        .page-hero-media {
+            position: relative;
+            border: 1px solid var(--gold-border);
+            padding: 8px;
+            background: var(--charcoal);
+            border-radius: 4px;
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.65), 0 0 32px rgba(151, 112, 213, 0.15);
+            overflow: hidden;
+        }
+
+        .page-hero-media img {
+            width: 100%;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+            display: block;
+            border-radius: 2px;
+            transition: transform var(--dur-slow) var(--ease-out);
+        }
+
+        .page-hero-media:hover img {
+            transform: scale(1.03);
+        }
+
+        .page-hero-media-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 60%, rgba(12, 10, 16, 0.6) 100%);
+            pointer-events: none;
+        }
+
+        /* ─── Gallery Filter Button ──────────────────────────────────────────────── */
+        .gallery-filter-btn {
+            background: transparent;
+            color: var(--silver);
+            border: 1px solid var(--border);
+            padding: 0.65rem 1.4rem;
+            font-size: 0.72rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all var(--dur-fast);
+            border-radius: 2px;
+        }
+
+        .gallery-filter-btn:hover {
+            color: var(--ivory);
+            border-color: var(--lavender);
+        }
+
+        .gallery-filter-btn.active {
+            background: var(--gold-subtle);
+            color: var(--chartreuse);
+            border-color: var(--chartreuse);
+            box-shadow: 0 0 16px rgba(197, 168, 92, 0.18);
+        }
+
+        /* ─── Card Features & Quick Actions ──────────────────────────────────────── */
+        .card-features {
+            list-style: none;
+            margin: 0 0 1.4rem;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .card-features li {
+            font-size: 0.82rem;
+            color: var(--silver);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .card-features li::before {
+            content: '✦';
+            color: var(--chartreuse);
+            font-size: 0.65rem;
+        }
+
+        .card-tag.gold,
+        .badge-gold {
+            color: var(--chartreuse);
+            border-color: var(--gold-border);
+            background: rgba(197, 168, 92, 0.12);
+        }
+
+        /* ─── Package Card Media & Duration ──────────────────────────────────────── */
+        .pkg-card-media {
+            position: relative;
+            overflow: hidden;
+            margin: -3rem -2.5rem 2rem -2.5rem;
+            aspect-ratio: 16/9;
+            background: var(--plum-dark);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .pkg-card-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--dur-slow) var(--ease-out);
+        }
+
+        .pkg-card:hover .pkg-card-media img {
+            transform: scale(1.04);
+        }
+
+        .pkg-duration {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-size: 0.8rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--lavender);
+            margin-bottom: 1.25rem;
+        }
+
+        .pkg-duration svg {
+            color: var(--chartreuse);
+        }
+
+        /* ─── Team Card Extensions ───────────────────────────────────────────────── */
+        .team-card-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .team-card-tags .card-tag {
+            position: static;
+            display: inline-block;
+            margin: 0;
+            padding: 3px 10px;
+            font-size: 0.65rem;
+        }
+
+        .team-card-foot {
+            margin-top: 1.5rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .team-card-img-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(12, 10, 16, 0.65) 0%, transparent 55%);
+            pointer-events: none;
+        }
+
+        /* ─── Layout Grids & Accessibility ───────────────────────────────────────── */
+        .preferred-artist-grid,
+        .seasonal-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        .svc-loading {
+            text-align: center;
+            color: var(--silver);
+            font-style: italic;
+            grid-column: 1 / -1;
+            padding: 4rem 0;
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+        }
+
+        /* ─── Reveal animations ──────────────────────────────────────────────────── */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out);
+        }
+
+        .reveal.in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-32px);
+            transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out);
+        }
+
+        .reveal-left.in {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(32px);
+            transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out);
+        }
+
+        .reveal-right.in {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* stagger children */
+        .stagger>* {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+        }
+
+        .stagger.in>*:nth-child(1) {
+            opacity: 1;
+            transform: none;
+            transition-delay: 0s;
+        }
+
+        .stagger.in>*:nth-child(2) {
+            opacity: 1;
+            transform: none;
+            transition-delay: 0.12s;
+        }
+
+        .stagger.in>*:nth-child(3) {
+            opacity: 1;
+            transform: none;
+            transition-delay: 0.24s;
+        }
+
+        .stagger.in>*:nth-child(4) {
+            opacity: 1;
+            transform: none;
+            transition-delay: 0.36s;
+        }
+
+        .stagger.in>*:nth-child(5) {
+            opacity: 1;
+            transform: none;
+            transition-delay: 0.48s;
+        }
+
+        .stagger.in>*:nth-child(6) {
+            opacity: 1;
+            transform: none;
+            transition-delay: 0.60s;
+        }
+
+        /* ─── Utility ────────────────────────────────────────────────────────────── */
+        .text-center {
+            text-align: center;
+        }
+
+        .text-lavender {
+            color: var(--lavender);
+        }
+
+        .text-ivory {
+            color: var(--ivory);
+        }
+
+        .text-chartreuse {
+            color: var(--chartreuse);
+        }
+
+        .mt-sm {
+            margin-top: 1rem;
+        }
+
+        .mt-md {
+            margin-top: 2rem;
+        }
+
+        .mt-lg {
+            margin-top: 3.5rem;
+        }
+
+        .mb-sm {
+            margin-bottom: 1rem;
+        }
+
+        .mb-md {
+            margin-bottom: 2rem;
+        }
+
+        /* Thin ruled line with centre icon */
+        .divider {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-block: 4rem;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        .divider-mark {
+            color: var(--lavender);
+            font-size: 1.2rem;
+            white-space: nowrap;
+        }
+
+        /* ─── Luxury Custom Cursor ────────────────────────────────────────────────── */
+        @media (hover: hover) and (pointer: fine) {
+            body {
+                cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2724%27%20height%3D%2724%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%3E%0A%20%20%3Cpath%20d%3D%27M4%203L11.5%2021L14.2%2013.8L21.4%2011.1L4%203Z%27%20fill%3D%27%230C0A10%27%20stroke%3D%27%23C5A85C%27%20stroke-width%3D%271.5%27%20stroke-linejoin%3D%27round%27/%3E%0A%20%20%3Ccircle%20cx%3D%2714%27%20cy%3D%2714%27%20r%3D%271.5%27%20fill%3D%27%23C5A85C%27/%3E%0A%3C/svg%3E") 4 3, auto;
+            }
+
+            a,
+            button,
+            .btn,
+            [role="button"],
+            select,
+            label,
+            .filter-btn,
+            .portfolio-asym-item,
+            .gallery-item,
+            .accord-btn,
+            .insta-cell,
+            .lightbox-close,
+            .lightbox-nav {
+                cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2728%27%20height%3D%2728%27%20viewBox%3D%270%200%2028%2028%27%20fill%3D%27none%27%3E%0A%20%20%3Ccircle%20cx%3D%2714%27%20cy%3D%2714%27%20r%3D%2710%27%20stroke%3D%27%23C5A85C%27%20stroke-width%3D%271.4%27%20stroke-dasharray%3D%274%202%27/%3E%0A%20%20%3Ccircle%20cx%3D%2714%27%20cy%3D%2714%27%20r%3D%272.5%27%20fill%3D%27%23C5A85C%27/%3E%0A%3C/svg%3E") 14 14, pointer;
+            }
+
+            .curalor-cursor-dot {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 6px;
+                height: 6px;
+                background: var(--chartreuse);
+                border-radius: 50%;
+                pointer-events: none;
+                z-index: 999999;
+                margin-left: -3px;
+                margin-top: -3px;
+                opacity: 0;
+                box-shadow: 0 0 10px rgba(197, 168, 92, 0.75);
+                transition: opacity 0.3s ease, background 0.25s ease, transform 0.15s ease;
+            }
+
+            .curalor-cursor-ring {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 32px;
+                height: 32px;
+                border: 1px solid rgba(197, 168, 92, 0.45);
+                background: rgba(197, 168, 92, 0.03);
+                border-radius: 50%;
+                pointer-events: none;
+                z-index: 999998;
+                margin-left: -16px;
+                margin-top: -16px;
+                opacity: 0;
+                backdrop-filter: blur(0.5px);
+                transition: opacity 0.3s ease, border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+            }
+
+            .curalor-cursor-dot.visible,
+            .curalor-cursor-ring.visible {
+                opacity: 1;
+            }
+
+            .curalor-cursor-ring.hovering {
+                border-color: rgba(197, 168, 92, 0.9);
+                background: rgba(197, 168, 92, 0.12);
+                box-shadow: 0 0 24px rgba(197, 168, 92, 0.35), inset 0 0 12px rgba(197, 168, 92, 0.15);
+            }
+
+            .curalor-cursor-dot.hovering {
+                transform: scale(0.65);
+                background: #FFFFFF;
+                box-shadow: 0 0 10px #FFFFFF;
+            }
+
+            .curalor-cursor-ring.clicking {
+                border-color: var(--chartreuse);
+                background: rgba(197, 168, 92, 0.25);
+            }
+
+            .curalor-cursor-ring.text-mode {
+                opacity: 0.15;
+                transform: scale(0.5) !important;
+            }
+        }
+
+        @media (hover: none) or (pointer: coarse) {
+
+            .curalor-cursor-dot,
+            .curalor-cursor-ring {
+                display: none !important;
+            }
+        }
+
+        /* ─── Prefers Reduced Motion ────────────────────────────────────────────── */
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            .reveal,
+            .reveal-left,
+            .reveal-right,
+            .stagger>* {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+        }
+
+
+        /* ─── Responsive Component Grids ─────────────────────────────────────────── */
+        .page-hero-btns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1.8rem;
+        }
+
+        .booking-info-grid {
+            margin-top: 4rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .bridal-lookbook-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.4rem;
+        }
+
+        .standards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 1.75rem;
+            margin-top: 3rem;
+        }
+
+        .offers-perks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+    </style>
+
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "CURALOR",
+    "description": "Luxury beauty atelier offering bespoke hair styling, skin rituals, bridal artistry and couture nail care.",
+    "priceRange": "₹₹₹",
+    "telephone": "+919876543210",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Pavilion 4, The Royal Crescent, Lavelle Road",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "Karnataka",
+      "postalCode": "560001",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!-- ═══════════════ NAVIGATION ═══════════════ -->
+    <nav class="nav" role="navigation" aria-label="Main">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-brand" aria-label="CURALOR — home">
+                <div class="nav-brand-name">CURALOR.</div>
+                <!--
+        <div class="nav-brand-tag">Beauty Atelier</div>-->
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="bridal.html">Bridal</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="team.html">Our Artists</a>
+                <a href="offers.html">Offers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-cta">
+                <a href="booking.html" class="btn btn-primary">Book Appointment</a>
+                <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="nav-drawer" role="dialog" aria-modal="true" aria-label="Navigation menu">
+        <div class="nav-drawer-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="bridal.html">Bridal</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="team.html">Our Artists</a>
+            <a href="offers.html">Offers</a>
+            <a href="booking.html">Book</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQs</a>
+        </div>
+        <div class="nav-drawer-footer">
+            <a href="booking.html" class="btn btn-accent">Reserve Your Session</a>
+            <p class="nav-drawer-contact" data-cfg="phone">+91 98765 43210</p>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <!-- ═══════════════ HERO ═══════════════ -->
+        <section class="hero" aria-label="Welcome to CURALOR">
+            <div class="hero-bg">
+                <img src="assets/images/hero-main.jpeg" alt="CURALOR luxury beauty atelier — haute couture editorial portrait"
+                    loading="eager" fetchpriority="high">
+            </div>
+
+            <!-- Purple glitter particles drifting bottom-right → top-left -->
+            <canvas class="hero-glitter" aria-hidden="true"></canvas>
+
+            <div class="hero-content">
+                <div class="wrap">
+                    <div class="hero-badge">
+                        <span class="hero-badge-dot"></span>
+                        Beauty Atelier &nbsp;·&nbsp; Personal Care &nbsp;·&nbsp; Artistry
+                    </div>
+
+                    <h1 class="hero-title">
+                        Where Beauty<br><em>Becomes Art.</em>
+                    </h1>
+
+                    <p class="hero-sub">
+                        Discover a more considered approach to beauty, artistry and personal care — designed for the
+                        individual who
+                        values thoughtful refinement over fleeting trends.
+                    </p>
+
+                    <div class="hero-btns">
+                        <a href="services.html" class="btn btn-primary">Explore Services</a>
+                        <a href="booking.html" class="btn btn-ghost">Book an Appointment</a>
+                    </div>
+
+                    <p class="empty-space">Empty</p>
+
+                    <div class="hero-stats">
+                        <div>
+                            <div class="hero-stat-num">8+</div>
+                            <div class="hero-stat-label">Years of Artistry</div>
+                        </div>
+                        <div>
+                            <div class="hero-stat-num">4,200+</div>
+                            <div class="hero-stat-label">Guests Served</div>
+                        </div>
+                        <div>
+                            <div class="hero-stat-num">100%</div>
+                            <div class="hero-stat-label">Personalized Care</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-scroll" aria-hidden="true">
+                <span class="hero-scroll-line"></span>
+                Scroll
+            </div>
+        </section>
+
+        <!-- ═══════════════ BRAND INTRO ═══════════════ -->
+        <section class="sect bg-dark">
+            <div class="wrap">
+                <div class="split">
+                    <div class="split-img reveal-left">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80"
+                            alt="CURALOR private styling suite interior" loading="lazy">
+                        <div class="split-img-accent">
+                            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80"
+                                alt="CURALOR botanical skin formulation and ritual" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="split-body reveal-right">
+                        <p class="eyebrow">Our Philosophy</p>
+                        <h2>Beauty is personal.<br>So is the experience.</h2>
+                        <p style="margin-top:1.4rem; font-size:1.1rem; color:var(--ivory); line-height:1.8;">
+                            CURALOR was founded on the belief that personal care should never feel transactional. We
+                            blend the
+                            intimate discretion of a private atelier with the technical precision of international haute
+                            beauty.
+                        </p>
+                        <p>
+                            Every appointment begins with listening — honouring your features, skin sensitivities,
+                            personal aesthetic,
+                            and lifestyle rhythm to deliver results that feel unmistakably yours.
+                        </p>
+                        <a href="about.html" class="link-arrow mt-md" style="display:inline-flex;">
+                            Discover the CURALOR Story <span class="arr">→</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════ STATS BAR ═══════════════ -->
+        <section aria-label="Atelier credentials">
+            <div class="wrap">
+                <div class="stat-bar stagger">
+                    <div class="stat-bar-item">
+                        <div class="stat-num">8+</div>
+                        <div class="stat-label">Years Established</div>
+                    </div>
+                    <div class="stat-bar-item">
+                        <div class="stat-num">16</div>
+                        <div class="stat-label">Bespoke Treatments</div>
+                    </div>
+                    <div class="stat-bar-item">
+                        <div class="stat-num">5</div>
+                        <div class="stat-label">Master Specialists</div>
+                    </div>
+                    <div class="stat-bar-item">
+                        <div class="stat-num">98%</div>
+                        <div class="stat-label">Returning Guests</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════ SIGNATURE SERVICES ═══════════════ -->
+        <section class="sect">
+            <div class="wrap">
+                <div class="sect-head">
+                    <p class="eyebrow">The Atelier Menu</p>
+                    <h2>Signature Offerings</h2>
+                    <p>Each treatment is individually composed — never templated, always tailored to the living canvas
+                        before us.
+                    </p>
+                </div>
+
+                <div class="cards stagger">
+                    <!-- Hair -->
+                    <article class="card">
+                        <div class="card-media">
+                            <span class="card-tag">Hair Artistry</span>
+                            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80"
+                                alt="Architectural hair design" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="eyebrow">Hair Design</p>
+                            <h3>Architectural Hair Design</h3>
+                            <p>Precision cutting, customised balayage, keratin smoothening and botanical hair spa
+                                rituals crafted to
+                                your unique texture and lifestyle.</p>
+                            <div class="card-foot">
+                                <div>
+                                    <div class="card-price">₹1,800+</div>
+                                    <div class="card-duration">From 45 mins</div>
+                                </div>
+                                <a href="services.html" class="link-arrow">Explore <span class="arr">→</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Skin -->
+                    <article class="card">
+                        <div class="card-media">
+                            <span class="card-tag">Skin Rituals</span>
+                            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80"
+                                alt="Luminescence skin therapy facial" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="eyebrow">Skin Therapy</p>
+                            <h3>Luminescence Skin Therapy</h3>
+                            <p>Hyaluronic hydra-infusion, clinical de-tan, jade stone lymphatic sculpting and
+                                restorative peptide
+                                masks calibrated to your barrier health.</p>
+                            <div class="card-foot">
+                                <div>
+                                    <div class="card-price">₹3,200+</div>
+                                    <div class="card-duration">From 60 mins</div>
+                                </div>
+                                <a href="services.html" class="link-arrow">Explore <span class="arr">→</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Bridal -->
+                    <article class="card">
+                        <div class="card-media">
+                            <span class="card-tag">Bridal Suite</span>
+                            <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80"
+                                alt="Bridal masterpiece artistry" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="eyebrow">Bridal Artistry</p>
+                            <h3>Bridal Master Artistry</h3>
+                            <p>Timeless ceremony and reception transformations — airbrush-finish bases, couture hair
+                                sculpting,
+                                dupatta architecture and a luxury touch-up kit.</p>
+                            <div class="card-foot">
+                                <div>
+                                    <div class="card-price">Consultation</div>
+                                    <div class="card-duration">From 120 mins</div>
+                                </div>
+                                <a href="bridal.html" class="link-arrow">Explore <span class="arr">→</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Nails -->
+                    <article class="card">
+                        <div class="card-media">
+                            <span class="card-tag">Nail Atelier</span>
+                            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80"
+                                alt="Haute couture nail artistry" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="eyebrow">Nail Care & Art</p>
+                            <h3>Haute Nail Couture</h3>
+                            <p>Sculpted extensions, chrome finishes, hand-painted botanical motifs, and spa-grade
+                                botanical manicure
+                                and pedicure rituals.</p>
+                            <div class="card-foot">
+                                <div>
+                                    <div class="card-price">₹2,200+</div>
+                                    <div class="card-duration">From 60 mins</div>
+                                </div>
+                                <a href="services.html" class="link-arrow">Explore <span class="arr">→</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Makeup -->
+                    <article class="card">
+                        <div class="card-media">
+                            <span class="card-tag">Makeup Artistry</span>
+                            <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80"
+                                alt="Evening makeup artistry" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="eyebrow">Occasion Makeup</p>
+                            <h3>Evening Atelier Glamour</h3>
+                            <p>Skin-first radiant base, bespoke eye artistry, individual lash curation and long-wear
+                                setting mist for
+                                galas, shoots and celebrations.</p>
+                            <div class="card-foot">
+                                <div>
+                                    <div class="card-price">₹4,500+</div>
+                                    <div class="card-duration">From 75 mins</div>
+                                </div>
+                                <a href="services.html" class="link-arrow">Explore <span class="arr">→</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Body -->
+                    <article class="card">
+                        <div class="card-media">
+                            <span class="card-tag">Body Rituals</span>
+                            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80"
+                                alt="Velvet body polishing ritual" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <p class="eyebrow">Grooming & Body</p>
+                            <h3>Velvet Body Polishing</h3>
+                            <p>Full-body walnut and rosehip exfoliation followed by a warm almond oil hydration seal and
+                                aromatherapy
+                                hand conditioning.</p>
+                            <div class="card-foot">
+                                <div>
+                                    <div class="card-price">₹4,200+</div>
+                                    <div class="card-duration">90 mins</div>
+                                </div>
+                                <a href="services.html" class="link-arrow">Explore <span class="arr">→</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div style="text-align:center; margin-top:3rem;" class="reveal">
+                    <a href="services.html" class="btn btn-ghost">View Full Services Directory</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════ IMAGE BAND ═══════════════ -->
+        <div class="img-band reveal">
+            <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1800&q=80"
+                alt="CURALOR atelier — detail and precision" loading="lazy">
+            <div class="img-band-overlay">
+                <div class="img-band-text">
+                    <p class="eyebrow chartreuse" style="margin-bottom:1.2rem;">Meticulous Craft</p>
+                    <h2>"Every detail matters."</h2>
+                    <p>From sterilised instruments and private suites to organic phyto-cleansers, every element of your
+                        session is
+                        curated for calm, comfort and precision.</p>
+                    <a href="about.html" class="btn btn-ghost">Our Standards</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══════════════ WHY CURALOR ═══════════════ -->
+        <section class="sect bg-dark">
+            <div class="wrap">
+                <div class="sect-head center reveal">
+                    <p class="eyebrow">The CURALOR Standard</p>
+                    <h2>The Four Pillars of Our Atelier</h2>
+                </div>
+
+                <div class="cards stagger">
+                    <div style="background:var(--obsidian); border:1px solid var(--border); padding:2.4rem;">
+                        <div
+                            style="font-family:var(--font-serif); font-size:3rem; color:var(--chartreuse); line-height:1; margin-bottom:1rem;">
+                            01</div>
+                        <h3 style="font-size:1.4rem; margin-bottom:0.7rem;">Personalized Attention</h3>
+                        <p style="font-size:0.93rem;">Unrushed appointments dedicated solely to understanding your
+                            aesthetic goals,
+                            scalp health, and skin histology before any treatment begins.</p>
+                    </div>
+                    <div style="background:var(--obsidian); border:1px solid var(--border); padding:2.4rem;">
+                        <div
+                            style="font-family:var(--font-serif); font-size:3rem; color:var(--lavender); line-height:1; margin-bottom:1rem;">
+                            02</div>
+                        <h3 style="font-size:1.4rem; margin-bottom:0.7rem;">Professional Artistry</h3>
+                        <p style="font-size:0.93rem;">Masters rigorously trained in contemporary global cutting,
+                            dermaceutical care
+                            and editorial bridal makeup across India and internationally.</p>
+                    </div>
+                    <div style="background:var(--obsidian); border:1px solid var(--border); padding:2.4rem;">
+                        <div
+                            style="font-family:var(--font-serif); font-size:3rem; color:var(--amethyst); line-height:1; margin-bottom:1rem;">
+                            03</div>
+                        <h3 style="font-size:1.4rem; margin-bottom:0.7rem;">Thoughtful Experience</h3>
+                        <p style="font-size:0.93rem;">A tranquil sanctuary with sound-buffered suites, curated herbal
+                            teas, and
+                            private styling stations shielded from urban commotion.</p>
+                    </div>
+                    <div style="background:var(--obsidian); border:1px solid var(--border); padding:2.4rem;">
+                        <div
+                            style="font-family:var(--font-serif); font-size:3rem; color:var(--chartreuse); line-height:1; margin-bottom:1rem;">
+                            04</div>
+                        <h3 style="font-size:1.4rem; margin-bottom:0.7rem;">Clinical Hygiene</h3>
+                        <p style="font-size:0.93rem;">Autoclave-sterilised tools, single-use biodegradable wraps, and
+                            sealed
+                            hypoallergenic dispensers — unsealed only in the client's presence.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════ PORTFOLIO PREVIEW ═══════════════ -->
+        <section class="sect">
+            <div class="wrap">
+                <div class="sect-head"
+                    style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1.5rem;">
+                    <div>
+                        <p class="eyebrow">Selected Artistry</p>
+                        <h2>Our Visual Portfolio</h2>
+                    </div>
+                    <a href="gallery.html" class="btn btn-ghost">Explore the Lookbook</a>
+                </div>
+
+                <!-- Editorial asymmetric layout -->
+                <div class="portfolio-asym-grid reveal">
+                    <a href="gallery.html" class="portfolio-asym-item item-main"
+                        aria-label="Bridal Couture Artistry - View in Lookbook">
+                        <img src="https://images.unsplash.com/photo-1609357605129-26f69add5d6e?auto=format&fit=crop&w=1000&q=85"
+                            alt="Regal Indian Bridal Couture Transformation" loading="lazy">
+                        <div class="portfolio-asym-overlay">
+                            <span class="badge-gold">Bridal Suite</span>
+                            <span class="portfolio-asym-title">Regal Heritage Couture</span>
+                            <span class="portfolio-asym-link">View Lookbook &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="gallery.html" class="portfolio-asym-item"
+                        aria-label="Contemporary Bridal Elegance - View in Lookbook">
+                        <img src="https://images.unsplash.com/photo-1519415943484-9fa1873496d4?auto=format&fit=crop&w=700&q=80"
+                            alt="Contemporary Bridal Elegance" loading="lazy">
+                        <div class="portfolio-asym-overlay">
+                            <span class="badge-gold">Bridal</span>
+                            <span class="portfolio-asym-title">Dewy Contemporary</span>
+                        </div>
+                    </a>
+                    <a href="gallery.html" class="portfolio-asym-item"
+                        aria-label="Luminescence Skin Therapy - View in Lookbook">
+                        <img src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=700&q=80"
+                            alt="Luminescence Botanical Skin Therapy" loading="lazy">
+                        <div class="portfolio-asym-overlay">
+                            <span class="badge-gold">Aesthetic Skin</span>
+                            <span class="portfolio-asym-title">Hydra Luminescence</span>
+                        </div>
+                    </a>
+                    <a href="gallery.html" class="portfolio-asym-item"
+                        aria-label="Editorial Dramatic Evening Makeup - View in Lookbook">
+                        <img src="https://images.unsplash.com/photo-1516914943479-89db7d9ae7f2?auto=format&fit=crop&w=700&q=80"
+                            alt="Dramatic Evening Makeup Artistry" loading="lazy">
+                        <div class="portfolio-asym-overlay">
+                            <span class="badge-gold">Makeup</span>
+                            <span class="portfolio-asym-title">Haute Gala Glamour</span>
+                        </div>
+                    </a>
+                    <a href="gallery.html" class="portfolio-asym-item"
+                        aria-label="Artisan Balayage & French Dimension - View in Lookbook">
+                        <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=80"
+                            alt="Artisan Balayage & French Dimension" loading="lazy">
+                        <div class="portfolio-asym-overlay">
+                            <span class="badge-gold">Hair Atelier</span>
+                            <span class="portfolio-asym-title">French Balayage</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════ BRIDAL FEATURE ═══════════════ -->
+        <section class="sect bg-plum">
+            <div class="wrap">
+                <div class="split reverse">
+                    <div class="split-body reveal-left">
+                        <p class="eyebrow">The Bridal Suite</p>
+                        <h2>For the moments<br>that become memories.</h2>
+                        <p style="margin-top:1.4rem; font-size:1.05rem; line-height:1.8;">
+                            CURALOR Bridal is a private appointment exclusively designed for brides, their families, and
+                            bridal
+                            parties. Every ceremony look is preceded by a comprehensive consultation, a pre-wedding skin
+                            preparation
+                            ritual, and a full hair and makeup trial.
+                        </p>
+                        <p>
+                            We limit our bridal bookings to ensure undivided creative focus on each celebration.
+                        </p>
+                        <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:2rem;">
+                            <a href="bridal.html" class="btn btn-primary">Explore Bridal Suite</a>
+                            <a href="booking.html?service=Bridal+Consultation&category=bridal"
+                                class="btn btn-ghost">Request a
+                                Trial</a>
+                        </div>
+                    </div>
+
+                    <div class="split-img reveal-right">
+                        <img src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=900&q=80"
+                            alt="Exquisite bridal hair and makeup — CURALOR" loading="lazy">
+                        <div class="split-img-accent">
+                            <img src="https://images.unsplash.com/photo-1546804784-896d0dca3805?auto=format&fit=crop&w=600&q=80"
+                                alt="Bridal veil and jewelry detail" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════ ARTISTS ═══════════════ -->
+        <section class="sect bg-dark">
+            <div class="wrap">
+                <div class="sect-head"
+                    style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1.5rem;">
+                    <div>
+                        <p class="eyebrow">The Atelier Collective</p>
+                        <h2>The Hands Behind the Artistry</h2>
+                    </div>
+                    <a href="team.html" class="btn btn-ghost">Meet All Artists</a>
+                </div>
+
+                <div class="team-grid stagger">
+                    <div class="team-card">
+                        <div class="team-card-img">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80"
+                                alt="Ananya Rao — Creative Hair Director" loading="lazy">
+                            <div class="team-card-img-overlay"></div>
+                        </div>
+                        <div class="team-card-body">
+                            <div class="team-card-role">Creative Hair Director</div>
+                            <div class="team-card-name">Ananya Rao</div>
+                            <div class="team-card-exp">12+ Years · Balayage & Precision Cutting</div>
+                            <div class="team-card-tags">
+                                <span class="card-tag">Balayage</span>
+                                <span class="card-tag">Structural Cuts</span>
+                                <span class="card-tag">Colour Chemistry</span>
+                            </div>
+                            <p class="team-card-bio">Internationally trained in Mumbai and Milan — Ananya's signature is
+                                dimensional
+                                colour that grows out beautifully over months, never lines.</p>
+                            <div class="team-card-foot">
+                                <a href="booking.html?service=Architectural+Haircut&artist=Ananya+Rao"
+                                    class="link-arrow">Book With
+                                    Ananya <span class="arr">→</span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-card-img">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80"
+                                alt="Meera Nair — Master Bridal Artist" loading="lazy">
+                            <div class="team-card-img-overlay"></div>
+                        </div>
+                        <div class="team-card-body">
+                            <div class="team-card-role">Master Bridal & Occasion Artist</div>
+                            <div class="team-card-name">Meera Nair</div>
+                            <div class="team-card-exp">10+ Years · Bridal & HD Artistry</div>
+                            <div class="team-card-tags">
+                                <span class="card-tag">Bridal Artistry</span>
+                                <span class="card-tag">Editorial Makeup</span>
+                                <span class="card-tag">Veil Draping</span>
+                            </div>
+                            <p class="team-card-bio">Meera crafts luminous bridal looks that photograph as beautifully
+                                as they appear
+                                in person — enduring twelve hours of ceremony and celebration.</p>
+                            <div class="team-card-foot">
+                                <a href="booking.html?service=Bridal+Master+Artistry&artist=Meera+Nair"
+                                    class="link-arrow">Book With
+                                    Meera <span class="arr">→</span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-card-img">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80"
+                                alt="Tara Varma — Senior Aesthetician" loading="lazy">
+                            <div class="team-card-img-overlay"></div>
+                        </div>
+                        <div class="team-card-body">
+                            <div class="team-card-role">Lead Aesthetician & Skin Therapist</div>
+                            <div class="team-card-name">Tara Varma</div>
+                            <div class="team-card-exp">8+ Years · Dermaceutical & Lymphatic</div>
+                            <div class="team-card-tags">
+                                <span class="card-tag">Dermaceutical</span>
+                                <span class="card-tag">Hydra-Infusion</span>
+                                <span class="card-tag">Lymphatic Lift</span>
+                            </div>
+                            <p class="team-card-bio">Tara views skin as a holistic ecosystem. Her peptide infusions and
+                                lymphatic
+                                sculpting sessions restore radiance and structural tone simultaneously.</p>
+                            <div class="team-card-foot">
+                                <a href="booking.html?service=Luminescence+Hydra-Infusion+Facial&artist=Tara+Varma"
+                                    class="link-arrow">Book With Tara <span class="arr">→</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+        <section class="sect">
+            <div class="wrap">
+                <div class="sect-head center reveal">
+                    <p class="eyebrow">Client Reflections</p>
+                    <h2>Words from Our Guests</h2>
+                </div>
+
+                <div class="testi-grid stagger">
+                    <div class="testi-card">
+                        <div class="testi-quote-mark">"</div>
+                        <p class="testi-text">"CURALOR completely transformed how I think about hair colouring. Ananya
+                            spent 20
+                            minutes analyzing my undertones before touching a bowl. The balayage grew out seamlessly for
+                            seven
+                            months."</p>
+                        <div class="testi-author">Priya S.</div>
+                        <div class="testi-service">Editorial Balayage · Lavelle Road</div>
+                    </div>
+
+                    <div class="testi-card">
+                        <div class="testi-quote-mark">"</div>
+                        <p class="testi-text">"For my wedding ceremony, Meera ensured my makeup looked like radiant
+                            second skin —
+                            never a mask. It lasted flawlessly through twelve hours of ceremonies and flash
+                            photography."</p>
+                        <div class="testi-author">Kavita M.</div>
+                        <div class="testi-service">Complete Bridal Experience</div>
+                    </div>
+
+                    <div class="testi-card">
+                        <div class="testi-quote-mark">"</div>
+                        <p class="testi-text">"Tara's hydra-infusion facial was unlike anything I'd experienced — my
+                            skin had a
+                            lit-from-within quality for nearly two weeks. The private suite and curated music made it
+                            genuinely
+                            restoring."</p>
+                        <div class="testi-author">Shreya K.</div>
+                        <div class="testi-service">Luminescence Hydra-Infusion Facial</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════ INSTAGRAM ═══════════════ -->
+        <section class="sect bg-dark" style="padding-bottom:2rem;">
+            <div class="wrap">
+                <div class="sect-head center reveal">
+                    <p class="eyebrow">Atelier Moments</p>
+                    <h2>Follow Our Daily Craft</h2>
+                    <p><a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" data-cfg="ig-link"
+                            style="color:var(--chartreuse);" data-cfg="ig-handle">@curalor.atelier</a></p>
+                </div>
+
+                <div class="insta-grid reveal">
+                    <a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" class="insta-cell"
+                        aria-label="Instagram post: Minimal Atelier Sanctuary Suite">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=500&q=80"
+                            alt="Minimal Atelier Sanctuary Suite" loading="lazy">
+                        <span class="insta-cell-icon" aria-hidden="true">♡</span>
+                    </a>
+                    <a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" class="insta-cell"
+                        aria-label="Instagram post: Wash Basin Sanctuary Ritual">
+                        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=500&q=80"
+                            alt="Wash Basin Sanctuary Ritual" loading="lazy">
+                        <span class="insta-cell-icon" aria-hidden="true">♡</span>
+                    </a>
+                    <a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" class="insta-cell"
+                        aria-label="Instagram post: Bridal Veil & Floral Curation">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=500&q=80"
+                            alt="Bridal Veil & Floral Curation" loading="lazy">
+                        <span class="insta-cell-icon" aria-hidden="true">♡</span>
+                    </a>
+                    <a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" class="insta-cell"
+                        aria-label="Instagram post: Botanical Skin Mask Ritual">
+                        <img src="https://images.unsplash.com/photo-1576426863848-c21f53c60b19?auto=format&fit=crop&w=500&q=80"
+                            alt="Botanical Skin Mask Ritual" loading="lazy">
+                        <span class="insta-cell-icon" aria-hidden="true">♡</span>
+                    </a>
+                    <a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" class="insta-cell"
+                        aria-label="Instagram post: Champagne Gold Artisan Nail Art">
+                        <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=500&q=80"
+                            alt="Champagne Gold Artisan Nail Art" loading="lazy">
+                        <span class="insta-cell-icon" aria-hidden="true">♡</span>
+                    </a>
+                </div>
+
+                <div style="text-align:center; margin-top:2rem;">
+                    <a href="https://instagram.com/curalor.atelier" target="_blank" rel="noopener" class="link-arrow"
+                        data-cfg="ig-link">
+                        Follow <span data-cfg="ig-handle">@curalor.atelier</span> <span class="arr">→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════ FINAL CTA ═══════════════ -->
+        <div class="cta-band">
+            <div class="wrap wrap-sm">
+                <p class="eyebrow chartreuse" style="justify-content:center; margin-bottom:1.2rem;">Begin Your
+                    Experience</p>
+                <h2>Your moment<br>starts here.</h2>
+                <p>Appointments at CURALOR are intentionally spaced to ensure full creative immersion. Reserve your
+                    session with
+                    our atelier concierge.</p>
+                <div class="cta-btns">
+                    <a href="booking.html" class="btn btn-primary">Book Your Appointment</a>
+                    <a href="contact.html" class="btn btn-ghost">Contact Concierge</a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer class="footer" role="contentinfo">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand-name">CURALOR</div>
+                    <div class="footer-brand-tag">Luxury Beauty Atelier</div>
+                    <p class="footer-brand-desc"
+                        style="font-family:var(--font-serif); font-style:italic; font-size:1rem; color:var(--lavender); margin-bottom:1rem;">
+                        "The Art of Feeling Unmistakably You."</p>
+                    <p class="footer-brand-desc">An exclusive beauty atelier offering considered personal care,
+                        certified
+                        aesthetics, and couture styling — Bengaluru.</p>
+                </div>
+
+                <div>
+                    <div class="footer-col-head">Navigation</div>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About CURALOR</a></li>
+                        <li><a href="services.html">Services Directory</a></li>
+                        <li><a href="bridal.html">Bridal Suite</a></li>
+                        <li><a href="gallery.html">Portfolio Lookbook</a></li>
+                        <li><a href="team.html">Our Artists</a></li>
+                        <li><a href="offers.html">Offers & Packages</a></li>
+                        <li><a href="faq.html">FAQs & Policies</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="footer-col-head">Services</div>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Architectural Haircut</a></li>
+                        <li><a href="services.html">Editorial Balayage</a></li>
+                        <li><a href="services.html">Keratin Smoothening</a></li>
+                        <li><a href="services.html">Hydra-Infusion Facial</a></li>
+                        <li><a href="bridal.html">Bridal Master Artistry</a></li>
+                        <li><a href="services.html">Haute Nail Art</a></li>
+                        <li><a href="services.html">Velvet Body Polish</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="footer-col-head">Atelier</div>
+                    <div class="footer-info">
+                        <div class="footer-info-item">
+                            <div class="footer-info-label">Address</div>
+                            <span data-cfg="address">Pavilion 4, The Royal Crescent, Lavelle Road, Bengaluru –
+                                560001</span>
+                        </div>
+                        <div class="footer-info-item">
+                            <div class="footer-info-label">Hours</div>
+                            <span data-cfg="hours-wd">Tue–Sat: 10:00 AM – 8:00 PM</span><br>
+                            <span data-cfg="hours-we">Sun: 11:00 AM – 7:00 PM</span><br>
+                            <span data-cfg="hours-cl" style="color:var(--chartreuse);">Mon: Studio Closed</span>
+                        </div>
+                        <div class="footer-info-item">
+                            <div class="footer-info-label">Concierge</div>
+                            <a href="tel:+919876543210" data-cfg="phone">+91 98765 43210</a><br>
+                            <a href="mailto:concierge@curalor.com" data-cfg="email">concierge@curalor.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>&copy; <span class="js-year">2026</span> CURALOR Beauty Atelier. All rights reserved.</div>
+                <div class="footer-legal">
+                    <a href="faq.html">Policies</a>
+                    <a href="faq.html">Hygiene Code</a>
+                    <a href="contact.html">Directions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="btt" aria-label="Back to top">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6" />
+        </svg>
+    </button>
+
+    <!-- CDN Libraries -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Application Scripts (NO Three.js) -->
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/jquery-interactions.js"></script>
+
+    <!-- ═══════════════ HERO PURPLE GLITTER ═══════════════ -->
+    <!-- Particles drift diagonally from the bottom-right corner
+       to the top-left, layered above the hero image.        -->
+      <!-- ═══════════════ HERO PURPLE GLITTER (REALISTIC FLAKES) ═══════════════ -->
+  <!-- Tumbling purple glitter flakes with sharp glint bursts.
+       Pre-rendered facet sprites + additive specular flares.
+       Particles drift from bottom-right corner to top-left.           -->
+  <script>
+  (function () {
+    'use strict';
+
+    var hero   = document.querySelector('.hero');
+    var canvas = document.querySelector('.hero-glitter');
+    if (!hero || !canvas || !canvas.getContext) return;
+
+    var ctx = canvas.getContext('2d');
+    var TAU = Math.PI * 2;
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* Deep purple palette — mid tones read best under screen blend */
+    var COLORS = [
+      '201,184,240',  /* lavender-pale */
+      '176,146,235',  /* lavender      */
+      '147,102,247',  /* violet        */
+      '183,148,255',  /* lilac         */
+      '210,190,255',  /* icy lilac     */
+      '128,90,215'    /* amethyst      */
+    ];
+
+    /* Travel direction: bottom-right → top-left */
+    var DX = -Math.SQRT1_2;
+    var DY = -Math.SQRT1_2;
+
+    var w = 0, h = 0;
+    var particles = [];
+    var spritePool = [];
+    var rafId = null, lastTs = 0, clock = 0;
+    var inView = true;
+
+    /* ────────────────────────────────────────────────────────
+       Shape paths — drawn onto a sprite's offscreen canvas
+       ──────────────────────────────────────────────────────── */
+    function pathDiamond(g, cx, cy, r) {
+      g.moveTo(cx, cy - r);
+      g.lineTo(cx + r * 0.55, cy);
+      g.lineTo(cx, cy + r);
+      g.lineTo(cx - r * 0.55, cy);
+      g.closePath();
+    }
+    function pathStar4(g, cx, cy, r) {
+      var inn = r * 0.32;
+      g.moveTo(cx, cy - r);
+      g.lineTo(cx + inn, cy - inn);
+      g.lineTo(cx + r, cy);
+      g.lineTo(cx + inn, cy + inn);
+      g.lineTo(cx, cy + r);
+      g.lineTo(cx - inn, cy + inn);
+      g.lineTo(cx - r, cy);
+      g.lineTo(cx - inn, cy - inn);
+      g.closePath();
+    }
+    function pathHex(g, cx, cy, r) {
+      for (var i = 0; i < 6; i++) {
+        var a = (i / 6) * TAU - Math.PI / 2;
+        var x = cx + Math.cos(a) * r;
+        var y = cy + Math.sin(a) * r;
+        if (i === 0) g.moveTo(x, y); else g.lineTo(x, y);
+      }
+      g.closePath();
+    }
+    function pathPentIrregular(g, cx, cy, r) {
+      for (var i = 0; i < 5; i++) {
+        var a  = (i / 5) * TAU - Math.PI / 2 + (Math.random() - 0.5) * 0.55;
+        var rr = r * (0.72 + Math.random() * 0.45);
+        var x  = cx + Math.cos(a) * rr;
+        var y  = cy + Math.sin(a) * rr;
+        if (i === 0) g.moveTo(x, y); else g.lineTo(x, y);
+      }
+      g.closePath();
+    }
+    function pathSquare(g, cx, cy, r) {
+      var s = r * 0.72;
+      g.rect(cx - s, cy - s, s * 2, s * 2);
+    }
+    function pathTriIrregular(g, cx, cy, r) {
+      for (var i = 0; i < 3; i++) {
+        var a  = (i / 3) * TAU - Math.PI / 2 + (Math.random() - 0.5) * 0.6;
+        var rr = r * (0.85 + Math.random() * 0.35);
+        var x  = cx + Math.cos(a) * rr;
+        var y  = cy + Math.sin(a) * rr;
+        if (i === 0) g.moveTo(x, y); else g.lineTo(x, y);
+      }
+      g.closePath();
+    }
+
+    var SHAPES = [pathDiamond, pathStar4, pathHex, pathPentIrregular, pathSquare, pathTriIrregular];
+
+    /* ────────────────────────────────────────────────────────
+       Pre-render a realistic glitter flake sprite (64×64)
+       ──────────────────────────────────────────────────────── */
+    function makeFlakeSprite(rgb, shapeFn) {
+      var S  = 64;
+      var c  = document.createElement('canvas');
+      c.width = S; c.height = S;
+      var g  = c.getContext('2d');
+      var cx = S / 2, cy = S / 2;
+      var R  = S / 2 - 2;
+
+      /* 1 — soft outer bloom (light scattered around the flake) */
+      var bloom = g.createRadialGradient(cx, cy, 0, cx, cy, R);
+      bloom.addColorStop(0,    'rgba(' + rgb + ',0.55)');
+      bloom.addColorStop(0.35, 'rgba(' + rgb + ',0.16)');
+      bloom.addColorStop(1,    'rgba(' + rgb + ',0)');
+      g.fillStyle = bloom;
+      g.fillRect(0, 0, S, S);
+
+      /* 2 — flake body path */
+      g.beginPath();
+      shapeFn(g, cx, cy, R * 0.62);
+
+      /* 3 — body fill: white specular (upper-left) → purple edges */
+      var body = g.createRadialGradient(
+        cx - R * 0.28, cy - R * 0.32, R * 0.02,
+        cx,            cy,            R * 0.72
+      );
+      body.addColorStop(0,    'rgba(255,255,255,0.98)');
+      body.addColorStop(0.18, 'rgba(255,255,255,0.85)');
+      body.addColorStop(0.40, 'rgba(' + rgb + ',0.95)');
+      body.addColorStop(0.75, 'rgba(' + rgb + ',0.55)');
+      body.addColorStop(1,    'rgba(' + rgb + ',0.12)');
+      g.fillStyle = body;
+      g.fill();
+
+      /* 4 — facet edge stroke */
+      g.strokeStyle = 'rgba(255,255,255,0.62)';
+      g.lineWidth   = S * 0.018;
+      g.lineJoin    = 'round';
+      g.stroke();
+
+      /* 5 — secondary off-centre hot-spot (faceted glint) */
+      var sp = g.createRadialGradient(
+        cx + R * 0.18, cy + R * 0.22, 0,
+        cx + R * 0.18, cy + R * 0.22, R * 0.28
+      );
+      sp.addColorStop(0,   'rgba(255,255,255,0.85)');
+      sp.addColorStop(0.5, 'rgba(255,255,255,0.32)');
+      sp.addColorStop(1,   'rgba(255,255,255,0)');
+      g.fillStyle = sp;
+      g.beginPath();
+      g.arc(cx + R * 0.18, cy + R * 0.22, R * 0.28, 0, TAU);
+      g.fill();
+
+      return c;
+    }
+
+    function buildSpritePool() {
+      spritePool = [];
+      for (var i = 0; i < 24; i++) {
+        var rgb   = COLORS[(Math.random() * COLORS.length) | 0];
+        var shape = SHAPES[(Math.random() * SHAPES.length) | 0];
+        spritePool.push(makeFlakeSprite(rgb, shape));
+      }
+    }
+
+    /* ────────────────────────────────────────────────────────
+       Sizing
+       ──────────────────────────────────────────────────────── */
+    function resize() {
+      var rect = hero.getBoundingClientRect();
+      var nw = Math.round(rect.width);
+      var nh = Math.round(rect.height);
+      if (!nw || !nh) return;
+      if (nw === w && nh === h && particles.length) return;
+
+      w = nw; h = nh;
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width  = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      canvas.style.width  = w + 'px';
+      canvas.style.height = h + 'px';
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      build();
+    }
+
+    /* ────────────────────────────────────────────────────────
+       Particles
+       ──────────────────────────────────────────────────────── */
+    function build() {
+      var target = Math.round((w * h) / 7000);
+      target = Math.max(60, Math.min(220, target));
+      particles = [];
+      for (var i = 0; i < target; i++) particles.push(makeParticle(true));
+    }
+
+    function makeParticle(scatter) {
+      var depth    = 0.25 + Math.random() * 0.75;
+      var feature  = Math.random() < 0.12;                       /* hero sparkle */
+      var baseSize = 0.6 + depth * 1.1 + (feature ? 1.3 : 0);
+
+      var p = {
+        x: 0, y: 0,
+        depth:        depth,
+        feature:      feature,
+        sprite:       spritePool[(Math.random() * spritePool.length) | 0],
+        size:         baseSize,
+        baseAlpha:    0.55 + depth * 0.40,
+        speed:        30 + depth * 95,
+        rot:          Math.random() * TAU,
+        rotVel:       (Math.random() - 0.5) * (0.6 + depth * 1.8),  /* rad/sec */
+        shinePhase:   Math.random() * TAU,
+        shineSpeed:   1.4 + Math.random() * 2.6,
+        twinklePhase: Math.random() * TAU,
+        twinkleSpeed: 0.6 + Math.random() * 1.1,
+        twinkle:      1
+      };
+
+      if (scatter) {
+        p.x = Math.random() * w;
+        p.y = Math.random() * h;
+      } else if (Math.random() < w / (w + h)) {
+        p.x = Math.random() * w;
+        p.y = h + 14;
+      } else {
+        p.x = w + 14;
+        p.y = Math.random() * h;
+      }
+      return p;
+    }
+
+    function update(dt) {
+      var cull = 80;
+      for (var i = 0; i < particles.length; i++) {
+        var p = particles[i];
+        p.x += DX * p.speed * dt;
+        p.y += DY * p.speed * dt;
+        p.rot += p.rotVel * dt;
+        p.shinePhase   = (p.shinePhase   + p.shineSpeed   * dt) % TAU;
+        p.twinklePhase = (p.twinklePhase + p.twinkleSpeed * dt) % TAU;
+        p.twinkle = 0.78 + 0.22 * Math.sin(p.twinklePhase);
+        if (p.x < -cull || p.y < -cull) particles[i] = makeParticle(false);
+      }
+    }
+
+    /* ────────────────────────────────────────────────────────
+       Render — two passes
+       ──────────────────────────────────────────────────────── */
+    function render() {
+      ctx.clearRect(0, 0, w, h);
+
+      /* ── Pass 1 · flake bodies (solid, source-over) ── */
+      ctx.globalCompositeOperation = 'source-over';
+      for (var i = 0; i < particles.length; i++) {
+        var p = particles[i];
+        ctx.save();
+        ctx.globalAlpha = p.baseAlpha * p.twinkle;
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        var half = p.size * 0.5;
+        ctx.drawImage(p.sprite, -half, -half, p.size, p.size);
+        ctx.restore();
+      }
+
+      /* ── Pass 2 · glint bursts (additive, lighter) ── */
+      ctx.globalCompositeOperation = 'lighter';
+      for (var i = 0; i < particles.length; i++) {
+        var p = particles[i];
+        /* Sharp peak — flake only "catches" the light briefly */
+        var g = Math.pow(Math.max(0, Math.sin(p.shinePhase)), 10);
+        if (g < 0.025) continue;
+
+        var burstR = p.size * (0.5 + g * (p.feature ? 1.6 : 1.2));
+
+        /* soft radial bloom */
+        var rg = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, burstR);
+        rg.addColorStop(0,    'rgba(255,255,255,' + (g * 0.95) + ')');
+        rg.addColorStop(0.22, 'rgba(245,235,255,' + (g * 0.55) + ')');
+        rg.addColorStop(0.55, 'rgba(190,150,255,' + (g * 0.18) + ')');
+        rg.addColorStop(1,    'rgba(150,110,220,0)');
+        ctx.globalAlpha = 1;
+        ctx.fillStyle = rg;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, burstR, 0, TAU);
+        ctx.fill();
+
+        /* 4-point cross flare — only on brighter peaks */
+        if (g > 0.35) {
+          var arm   = burstR * (1.15 + g * 0.85);
+          var lineW = Math.max(0.6, p.size * 0.22 + g * 0.9);
+
+          var lgH = ctx.createLinearGradient(p.x - arm, p.y, p.x + arm, p.y);
+          lgH.addColorStop(0,   'rgba(255,255,255,0)');
+          lgH.addColorStop(0.5, 'rgba(255,255,255,' + (g * 0.90) + ')');
+          lgH.addColorStop(1,   'rgba(255,255,255,0)');
+          ctx.fillStyle = lgH;
+          ctx.fillRect(p.x - arm, p.y - lineW / 2, arm * 2, lineW);
+
+          var lgV = ctx.createLinearGradient(p.x, p.y - arm, p.x, p.y + arm);
+          lgV.addColorStop(0,   'rgba(255,255,255,0)');
+          lgV.addColorStop(0.5, 'rgba(255,255,255,' + (g * 0.90) + ')');
+          lgV.addColorStop(1,   'rgba(255,255,255,0)');
+          ctx.fillStyle = lgV;
+          ctx.fillRect(p.x - lineW / 2, p.y - arm, lineW, arm * 2);
+        }
+      }
+
+      ctx.globalCompositeOperation = 'source-over';
+    }
+
+    /* ────────────────────────────────────────────────────────
+       Loop
+       ──────────────────────────────────────────────────────── */
+    function frame(ts) {
+      rafId = requestAnimationFrame(frame);
+      if (!lastTs) lastTs = ts;
+      var dt = (ts - lastTs) / 1000;
+      lastTs = ts;
+      if (dt > 0.05) dt = 0.05;
+      clock += dt;
+      update(dt);
+      render();
+    }
+
+    function start() {
+      if (reduceMotion || rafId !== null || !inView || document.hidden) return;
+      lastTs = 0;
+      rafId = requestAnimationFrame(frame);
+    }
+
+    function stop() {
+      if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; }
+    }
+
+    /* ────────────────────────────────────────────────────────
+       Wiring
+       ──────────────────────────────────────────────────────── */
+    var resizeTimer;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () {
+        resize();
+        if (reduceMotion) render();
+      }, 180);
+    });
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        inView = entries[0].isIntersecting;
+        if (inView) start(); else stop();
+      }, { threshold: 0 }).observe(hero);
+    }
+
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stop(); else start();
+    });
+
+    /* Boot */
+    buildSpritePool();
+    resize();
+    if (reduceMotion) { render(); } else { start(); }
+  })();
+  </script>
+</body>
+
+</html>

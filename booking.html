@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointment Enquiry — CURALOR Luxury Beauty Atelier</title>
+  <meta name="description"
+    content="Reserve your bespoke beauty experience at CURALOR Atelier. Direct concierge appointment enquiry with WhatsApp booking confirmation.">
+  <link rel="canonical" href="https://curalor.com/booking.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/booking.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav class="nav" role="navigation" aria-label="Main">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand" aria-label="CURALOR — home">
+        <div class="nav-brand-name">CURALOR.</div>
+        <!--
+        <div class="nav-brand-tag">Beauty Atelier</div>-->
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="bridal.html">Bridal</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="team.html">Our Artists</a>
+        <a href="offers.html">Offers</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a href="booking.html" class="btn btn-primary active">Book Appointment</a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="nav-drawer" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="nav-drawer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="bridal.html">Bridal</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="team.html">Our Artists</a>
+      <a href="offers.html">Offers</a>
+      <a href="booking.html" class="active">Book</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQs</a>
+    </div>
+    <div class="nav-drawer-footer">
+      <a href="booking.html" class="btn btn-accent">Reserve Your Session</a>
+      <p class="nav-drawer-contact" data-cfg="phone">+91 98765 43210</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ═══════════════ PAGE HERO ═══════════════ -->
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="page-hero-inner">
+          <div class="page-hero-body reveal-left">
+            <p class="eyebrow">Atelier Reservation</p>
+            <h1>Make time<br><em>for yourself.</em></h1>
+            <p>
+              Please submit your appointment enquiry below. Your request will be formatted and handed over directly to
+              our atelier concierge on WhatsApp to finalize calendar scheduling.
+            </p>
+          </div>
+          <div class="page-hero-media reveal-right">
+            <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=80"
+              alt="CURALOR private sanctuary suite" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ BOOKING ENQUIRY FORM ═══════════════ -->
+    <section class="sect">
+      <div class="wrap wrap-md">
+        <div style="background:var(--charcoal); border:1px solid var(--border); padding:clamp(2rem, 5vw, 3.8rem);"
+          class="reveal">
+
+          <div id="booking-feedback" class="form-msg"></div>
+
+          <form id="enquiry-form">
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="booking-name">Full Name *</label>
+                <input type="text" id="booking-name" class="form-control" placeholder="e.g., Deepika Sen" required>
+                <div class="form-error">Please provide your full name.</div>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="booking-phone">Phone Number (WhatsApp Preferred) *</label>
+                <input type="tel" id="booking-phone" class="form-control" placeholder="e.g., +91 98765 43210" required>
+                <div class="form-error">Please provide a valid 10-digit mobile number.</div>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="booking-email">Email Address (Optional)</label>
+                <input type="email" id="booking-email" class="form-control" placeholder="e.g., deepika@example.com">
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="booking-category">Treatment Category *</label>
+                <select id="booking-category" class="form-control form-select" required>
+                  <option value="general">Select category...</option>
+                  <option value="hair">Hair Design &amp; Styling</option>
+                  <option value="skin">Skin &amp; Facial Rituals</option>
+                  <option value="makeup">Occasion Makeup Artistry</option>
+                  <option value="bridal">Bridal Suite Collections</option>
+                  <option value="nails">Nail Care &amp; Extensions</option>
+                  <option value="grooming">Grooming &amp; Body Polishing</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="booking-service">Specific Treatment or Service Requested *</label>
+                <input type="text" id="booking-service" class="form-control" list="services-datalist"
+                  placeholder="e.g., Architectural Haircut or Balayage" required>
+                <datalist id="services-datalist">
+                  <!-- Populated dynamically based on category selection -->
+                  <option value="Architectural Haircut & Bespoke Styling">
+                  <option value="Couture Keratin Smoothening">
+                  <option value="Deep Restorative Botanical Hair Spa">
+                  <option value="Editorial Balayage & Bespoke Highlights">
+                  <option value="Signature Wash & Velvet Blowdry">
+                  <option value="Luminescence Hydra-Infusion Facial">
+                  <option value="Deep Pore Purifying & De-Tan Therapy">
+                  <option value="Sculpting Peptide & Collagen Lifting">
+                  <option value="Evening Atelier Party Glamour">
+                  <option value="High-Definition Editorial Makeup">
+                  <option value="Bespoke Bridal Master Artistry">
+                  <option value="The Complete Bridal Experience">
+                  <option value="The Atelier Reset Ritual">
+                  <option value="The Editorial Style Harmony">
+                  <option value="The Celebration Radiance Duo">
+                  <option value="Haute Gel Extensions & Nail Art">
+                  <option value="Botanical Manicure & Pedicure Ritual">
+                  <option value="Brow Architecture & Precision Shaping">
+                  <option value="Velvet Rose & Coffee Body Polishing">
+                </datalist>
+                <div class="form-error">Please indicate the treatment you wish to reserve.</div>
+                <div id="service-hint"
+                  style="font-size:0.78rem; color:var(--chartreuse); margin-top:0.4rem; display:none;"></div>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="booking-artist">Preferred Specialist (Optional)</label>
+                <select id="booking-artist" class="form-control form-select">
+                  <option value="">Any Available Senior Specialist</option>
+                  <option value="Ananya Rao">Ananya Rao (Creative Hair Director)</option>
+                  <option value="Meera Nair">Meera Nair (Master Bridal Artist)</option>
+                  <option value="Tara Varma">Tara Varma (Lead Aesthetician)</option>
+                  <option value="Devika Joshi">Devika Joshi (Master Nail Couturier)</option>
+                  <option value="Rohan Sen">Rohan Sen (Senior Master Colorist)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="booking-date">Preferred Date *</label>
+                <input type="date" id="booking-date" class="form-control" required>
+                <div id="date-notice"
+                  style="font-size:0.78rem; color:var(--lavender); margin-top:0.35rem; display:none;"></div>
+                <div class="form-error">Please select a valid future date.</div>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="booking-time">Preferred Time Slot *</label>
+                <select id="booking-time" class="form-control form-select" required>
+                  <option value="Morning (10:00 AM – 1:00 PM)">Morning (10:00 AM – 1:00 PM)</option>
+                  <option value="Afternoon (1:00 PM – 4:30 PM)">Afternoon (1:00 PM – 4:30 PM)</option>
+                  <option value="Evening (4:30 PM – 7:30 PM)">Evening (4:30 PM – 7:30 PM)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="booking-notes">Special Requests, Allergies or Notes</label>
+              <textarea id="booking-notes" class="form-control" rows="3"
+                placeholder="Tell us about existing hair dyes, skin sensitivities, or special timing constraints..."></textarea>
+            </div>
+
+            <div class="form-field">
+              <label class="form-check">
+                <input type="checkbox" id="booking-consent" required>
+                <span>I understand that this form prepares an appointment enquiry for the CURALOR Concierge, and final
+                  slot confirmation is validated via WhatsApp or telephone. *</span>
+              </label>
+              <div class="form-error">Please acknowledge the enquiry terms.</div>
+            </div>
+
+            <div style="margin-top:2rem;">
+              <button type="submit" class="btn btn-primary" style="width:100%;">
+                Generate WhatsApp Appointment Request &rarr;
+              </button>
+            </div>
+          </form>
+
+        </div>
+
+        <!-- ═══════════════ ATELIER PROTOCOLS ═══════════════ -->
+        <div
+          style="margin-top:4rem; display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:2rem;"
+          class="reveal">
+          <div style="background:var(--charcoal); border:1px solid var(--border); padding:2rem;">
+            <p class="eyebrow chartreuse" style="margin-bottom:0.5rem;">Direct Line</p>
+            <h4 style="margin-bottom:0.6rem;">Prefer Speaking With Reception?</h4>
+            <p style="font-size:0.9rem; margin-bottom:1rem;">Our concierge desk is available Tuesday through Sunday to
+              assist with immediate calendar bookings.</p>
+            <a href="tel:+919876543210" data-cfg="phone" class="link-arrow">+91 98765 43210 <span
+                class="arr">→</span></a>
+          </div>
+
+          <div style="background:var(--charcoal); border:1px solid var(--border); padding:2rem;">
+            <p class="eyebrow" style="margin-bottom:0.5rem;">Etiquette</p>
+            <h4 style="margin-bottom:0.6rem;">Rescheduling Policy</h4>
+            <p style="font-size:0.9rem;">We kindly request a minimum of 24 hours notice for any cancellation or
+              rescheduling to release the private suite for waitlisted guests.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">CURALOR</div>
+          <div class="footer-brand-tag">Luxury Beauty Atelier</div>
+          <p
+            style="font-family:var(--font-serif); font-style:italic; font-size:1rem; color:var(--lavender); margin-bottom:1rem;">
+            "The Art of Feeling Unmistakably You."</p>
+          <p style="font-size:0.88rem; max-width:300px; line-height:1.75;">An exclusive beauty atelier offering
+            considered personal care, certified aesthetics, and couture styling — Bengaluru.</p>
+        </div>
+
+        <div>
+          <div class="footer-col-head">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About CURALOR</a></li>
+            <li><a href="services.html">Services Directory</a></li>
+            <li><a href="bridal.html">Bridal Suite</a></li>
+            <li><a href="gallery.html">Portfolio Lookbook</a></li>
+            <li><a href="team.html">Our Artists</a></li>
+            <li><a href="offers.html">Offers &amp; Packages</a></li>
+            <li><a href="faq.html">FAQs &amp; Policies</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-head">Services</div>
+          <ul class="footer-links">
+            <li><a href="services.html">Architectural Haircut</a></li>
+            <li><a href="services.html">Editorial Balayage</a></li>
+            <li><a href="services.html">Hydra-Infusion Facial</a></li>
+            <li><a href="bridal.html">Bridal Master Artistry</a></li>
+            <li><a href="services.html">Haute Nail Art</a></li>
+            <li><a href="booking.html">Private Consultation</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-head">Atelier</div>
+          <div class="footer-info">
+            <div class="footer-info-item">
+              <div class="footer-info-label">Address</div>
+              <span data-cfg="address">Pavilion 4, The Royal Crescent, Lavelle Road, Bengaluru – 560001</span>
+            </div>
+            <div class="footer-info-item">
+              <div class="footer-info-label">Hours</div>
+              <span data-cfg="hours-wd">Tue–Sat: 10:00 AM – 8:00 PM</span><br>
+              <span data-cfg="hours-we">Sun: 11:00 AM – 7:00 PM</span><br>
+              <span data-cfg="hours-cl" style="color:var(--chartreuse);">Mon: Studio Closed</span>
+            </div>
+            <div class="footer-info-item">
+              <div class="footer-info-label">Concierge</div>
+              <a href="tel:+919876543210" data-cfg="phone">+91 98765 43210</a><br>
+              <a href="mailto:concierge@curalor.com" data-cfg="email">concierge@curalor.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span class="js-year">2026</span> CURALOR Beauty Atelier. All rights reserved.</div>
+        <div class="footer-legal">
+          <a href="faq.html">Policies</a>
+          <a href="faq.html">Hygiene Code</a>
+          <a href="contact.html">Directions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="btt" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/jquery-interactions.js"></script>
+  <script src="assets/js/booking.js"></script>
+</body>
+
+</html>

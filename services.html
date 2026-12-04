@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Explore the full CURALOR services directory — architectural haircuts, editorial colour, advanced skin rituals, bridal artistry, nail couture and more. Bengaluru's finest beauty atelier.">
+  <link rel="canonical" href="https://curalor.com/services.html">
+  <title>Services &amp; Treatments — CURALOR Beauty Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/services.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body class="bg-darker">
+
+  <!-- NAV -->
+  <nav class="nav" role="navigation" aria-label="Main">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand" aria-label="CURALOR — home">
+        <div class="nav-brand-name">CURALOR.</div>
+        <!--
+        <div class="nav-brand-tag">Beauty Atelier</div>-->
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="bridal.html">Bridal</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="team.html">Our Artists</a>
+        <a href="offers.html">Offers</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-cta">
+        <a href="booking.html" class="btn btn-primary">Book Appointment</a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-drawer" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="nav-drawer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="bridal.html">Bridal</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="team.html">Our Artists</a>
+      <a href="offers.html">Offers</a>
+      <a href="booking.html">Book</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQs</a>
+    </div>
+    <div class="nav-drawer-footer">
+      <a href="booking.html" class="btn btn-accent">Reserve Your Session</a>
+      <p class="nav-drawer-contact" data-cfg="phone">+91 98765 43210</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════ LARGE CINEMATIC SERVICES BANNER ═══════════════ -->
+  <section class="services-banner" aria-label="Services Atelier Banner">
+    <div class="services-banner-bg">
+      <img src="assets/images/hero10.avif"
+        alt="CURALOR Haute Couture Services Atelier — Bengaluru" loading="eager" fetchpriority="high">
+      <div class="services-banner-overlay"></div>
+    </div>
+
+    <div class="wrap services-banner-content">
+      <div class="services-banner-body reveal">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          The Atelier Directory &nbsp;·&nbsp; Bengaluru &nbsp;·&nbsp; Bespoke Rituals
+        </div>
+
+        <h1 class="hero-title">
+          Considered Care.<br><em>Exquisite Craft.</em>
+        </h1>
+
+        <p class="hero-sub">
+          Every ritual at CURALOR is a study in precision — formulated to honour your individual skin, hair architecture, and personal narrative. Browse our curated directory or filter by discipline below.
+        </p>
+
+        <div class="hero-btns">
+          <a href="booking.html" class="btn btn-accent">Reserve a Session</a>
+          <a href="#svc-filters" class="btn btn-ghost">Explore Treatments &darr;</a>
+        </div>
+
+        <div class="services-banner-stats">
+          <div class="services-banner-stat">
+            <span class="stat-num">16<em>+</em></span>
+            <span class="stat-lbl">Master Treatments</span>
+          </div>
+          <div class="services-banner-stat">
+            <span class="stat-num">06</span>
+            <span class="stat-lbl">Dedicated Disciplines</span>
+          </div>
+          <div class="services-banner-stat">
+            <span class="stat-num">100<em>%</em></span>
+            <span class="stat-lbl">Bespoke Protocols</span>
+          </div>
+          <div class="services-banner-stat">
+            <span class="stat-num">05</span>
+            <span class="stat-lbl">Private Sanctuary Suites</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="hero-scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+
+  <!-- SEARCH + FILTER -->
+  <section class="sect sect-tight bg-dark" aria-label="Search and filter services">
+    <div class="wrap">
+
+      <div class="sect-head center reveal" style="margin-bottom:2.5rem;">
+        <p class="eyebrow">Explore Our Services</p>
+        <h2>Find Your <em>Treatment</em></h2>
+        <p style="max-width:520px; margin:0 auto; line-height:1.8; color:var(--silver);">From a quiet afternoon hair
+          ritual to a full-day atelier experience — every service is designed with you at its centre.</p>
+      </div>
+
+      <!-- SEARCH BAR -->
+      <div class="search-wrap reveal" style="max-width:560px; margin:0 auto 2.25rem;">
+        <label for="svc-search" class="sr-only">Search services</label>
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input type="search" id="svc-search" class="search-input"
+          placeholder="Search treatments — e.g. balayage, facial, nails…" aria-label="Search services"
+          autocomplete="off">
+      </div>
+
+      <!-- FILTER ROW -->
+      <div class="filter-row reveal" id="svc-filters" role="group" aria-label="Filter services by category"
+        style="justify-content:center; margin-bottom:3rem;">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="hair">Hair</button>
+        <button class="filter-btn" data-filter="skin">Skin</button>
+        <button class="filter-btn" data-filter="makeup">Makeup</button>
+        <button class="filter-btn" data-filter="bridal">Bridal</button>
+        <button class="filter-btn" data-filter="nails">Nails</button>
+        <button class="filter-btn" data-filter="grooming">Grooming</button>
+      </div>
+
+      <!-- SERVICES GRID — JS-rendered by services.js -->
+      <div id="svc-grid" class="cards stagger" role="list" aria-live="polite" aria-label="Services list">
+        <article class="card service-card" data-cat="hair" data-category="hair">
+          <div class="card-media">
+            <span class="card-tag gold">Signature</span>
+            <img src="assets/images/s7.avif" alt="Architectural Haircut & Bespoke Styling" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow gold" style="font-size:0.68rem; margin-bottom:0.4rem;">Hair Design</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Architectural Haircut &amp; Bespoke Styling</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 60 mins
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">In-depth face-shape and scalp consultation followed by precision scissor architecture, botanical wash, and an editorial blowout tailored to your natural movement.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Face-Shape &amp; Bone Structure Mapping</li>
+            <li>Organic Phyto-Wash &amp; Scalp Massage</li>
+            <li>Effortless Runway Blowdry Finish</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹1,800 – ₹3,500</div>
+              <a href="booking.html?service=Architectural%20Haircut%20&%20Bespoke%20Styling&amp;category=hair" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="hair" data-category="hair">
+          <div class="card-media">
+            <span class="card-tag ">Popular</span>
+            <img src="assets/images/s19.avif" alt="Couture Keratin Smoothening" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Hair Design</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Couture Keratin Smoothening</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 3.5 hrs
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Deep restorative protein infusion eliminating frizz and humidity vulnerability while preserving natural body, velvet movement, and liquid-glass shine.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Formaldehyde-Free Botanical Keratin</li>
+            <li>Thermal Sealing &amp; Moisture Lock</li>
+            <li>Includes Take-Home Care Compendium</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹6,500+</div>
+              <a href="booking.html?service=Couture%20Keratin%20Smoothening&amp;category=hair" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="hair" data-category="hair">
+          <div class="card-media">
+            <span class="card-tag ">Relaxation</span>
+            <img src="assets/images/s21.avif" alt="Deep Restorative Botanical Hair Spa" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Hair Design</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Deep Restorative Botanical Hair Spa</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 75 mins
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">A sensory scalp sanctuary combining essential phyto-oils, targeted acupressure scalp massage, micro-mist warm steam infusion, and a nourishing hair bath.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Acupressure Scalp &amp; Neck Massage</li>
+            <li>Warm Micro-Mist Essential Steam</li>
+            <li>Intense Cuticle Repair Mask</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹2,400+</div>
+              <a href="booking.html?service=Deep%20Restorative%20Botanical%20Hair%20Spa&amp;category=hair" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="hair" data-category="hair">
+          <div class="card-media">
+            <span class="card-tag ">Artistry</span>
+            <img src="assets/images/s32.avif" alt="Editorial Balayage & Bespoke Highlights" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Hair Design</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Editorial Balayage &amp; Bespoke Highlights</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 3 hrs
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Hand-painted dimensional color calibrated to your skin undertone. Powered by Olaplex bond-builders and sealed with a high-gloss tonal glazing.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Custom Undertone Color Chemistry</li>
+            <li>Olaplex Plex Bond-Protection</li>
+            <li>Seamless Multi-Month Grow-Out Line</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹5,500+</div>
+              <a href="booking.html?service=Editorial%20Balayage%20&%20Bespoke%20Highlights&amp;category=hair" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="hair" data-category="hair">
+          <div class="card-media">
+            <span class="card-tag ">Atelier Quick</span>
+            <img src="assets/images/s24.avif" alt="Signature Wash & Velvet Blowdry" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Hair Design</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Signature Wash &amp; Velvet Blowdry</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 45 mins
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">A sensory hair bath using curated Kérastase cleansers, thermal protection shield, and a sculpted round-brush blowout with touchable bounce.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Sensory Scalp Rinse &amp; Massage</li>
+            <li>Weightless Heat Defense Primer</li>
+            <li>Couture Wave or Sleek Finish</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹1,200+</div>
+              <a href="booking.html?service=Signature%20Wash%20&%20Velvet%20Blowdry&amp;category=hair" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="skin" data-category="skin">
+          <div class="card-media">
+            <span class="card-tag gold">Bestseller</span>
+            <img src="assets/images/s27.avif" alt="Luminescence Hydra-Infusion Facial" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Skin Therapy</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Luminescence Hydra-Infusion Facial</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 75 mins
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Ultrasonic pore refinement, deep hyaluronic cellular infusion, chilled jade stone lymphatic drainage, and an oxygenated hydration seal.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Dermal Moisture Level Analysis</li>
+            <li>Cold Jade Contouring Therapy</li>
+            <li>Pure Botanical Hyaluronic Seal</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹3,800+</div>
+              <a href="booking.html?service=Luminescence%20Hydra-Infusion%20Facial&amp;category=skin" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="skin" data-category="skin">
+          <div class="card-media">
+            <span class="card-tag ">Restorative</span>
+            <img src="assets/images/s4.avif" alt="Deep Pore Purifying & De-Tan Therapy" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Skin Therapy</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Deep Pore Purifying &amp; De-Tan Therapy</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 60 mins
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Enzyme exfoliation, botanical steam, painless ultrasonic pore clearing, and a marine algae treatment mask that reverses sun-induced stress.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Natural Fruit Enzyme Micro-Peel</li>
+            <li>Ultrasonic Comedone Extraction</li>
+            <li>Mineral Seaweed Calming Mask</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹3,200+</div>
+              <a href="booking.html?service=Deep%20Pore%20Purifying%20&%20De-Tan%20Therapy&amp;category=skin" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="skin" data-category="skin">
+          <div class="card-media">
+            <span class="card-tag ">Anti-Age</span>
+            <img src="assets/images/s12.avif" alt="Sculpting Peptide & Collagen Lifting" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Skin Therapy</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Sculpting Peptide &amp; Collagen Lifting</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 90 mins
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Targeted facial architecture utilizing microcurrent toning and concentrated bio-peptides to sculpt cheekbones, define the jawline, and plump fine lines.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Microcurrent Muscle Stimulation</li>
+            <li>Bio-Active Marine Collagen Serum</li>
+            <li>Neck &amp; Décolleté Lymphatic Release</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹4,800+</div>
+              <a href="booking.html?service=Sculpting%20Peptide%20&%20Collagen%20Lifting&amp;category=skin" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="makeup" data-category="makeup">
+          <div class="card-media">
+            <span class="card-tag ">Evening</span>
+            <img src="assets/images/s13.avif" alt="Evening Atelier Party Glamour" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Makeup Artistry</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Evening Atelier Party Glamour</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 75 mins
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Skin-first radiant base, bespoke eye sculpting, individual flutter lashes, and a transfer-proof 12-hour setting veil engineered for cocktail evenings and galas.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Flawless Demi-Matte Skin Base</li>
+            <li>Curated Individual Lash Placement</li>
+            <li>Custom Blended Lip Formulation</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹4,500+</div>
+              <a href="booking.html?service=Evening%20Atelier%20Party%20Glamour&amp;category=makeup" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="makeup" data-category="makeup">
+          <div class="card-media">
+            <span class="card-tag ">Artistry</span>
+            <img src="assets/images/s14.avif" alt="High-Definition Editorial Makeup" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Makeup Artistry</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">High-Definition Editorial Makeup</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 90 mins
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Studio-calibrated makeup perfected under camera flash and natural sunlight. Precision sculpting designed for portraits, fashion shoots, and high-profile occasions.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Flash-Proof Micro-Pigment Application</li>
+            <li>Precision Eyebrow &amp; Lash Architecture</li>
+            <li>Touch-Up Kit with Blotting Papers</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹6,000+</div>
+              <a href="booking.html?service=High-Definition%20Editorial%20Makeup&amp;category=makeup" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="bridal" data-category="bridal">
+          <div class="card-media">
+            <span class="card-tag ">Master Suite</span>
+            <img src="assets/images/s36.avif" alt="Bespoke Bridal Master Artistry" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Bridal Suite</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Bespoke Bridal Master Artistry</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 3 hrs
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Exquisite ceremony transformation by our Creative Bridal Director. Includes pre-wedding skin preparation, couture veil anchoring, and deluxe emergency touch-up kit.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Private Secluded Bridal Suite</li>
+            <li>Dupatta, Veil &amp; Jewelry Architecture</li>
+            <li>Full Deluxe Bridal Touch-Up Palette</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">Consultation</div>
+              <a href="booking.html?service=Bespoke%20Bridal%20Master%20Artistry&amp;category=bridal" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="bridal" data-category="bridal">
+          <div class="card-media">
+            <span class="card-tag ">Occasion</span>
+            <img src="assets/images/hero5.avif" alt="Reception & Sangeet Couture Look" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Bridal Suite</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Reception &amp; Sangeet Couture Look</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 2.5 hrs
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Sophisticated contemporary glamour crafted to endure hours of celebration, dance, and reception lighting without creasing or fading.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Enduring High-Humidity Base</li>
+            <li>Architectural Bun or Hollywood Waves</li>
+            <li>Saree &amp; Lehenga Pleat Pinning</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">Consultation</div>
+              <a href="booking.html?service=Reception%20&%20Sangeet%20Couture%20Look&amp;category=bridal" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="nails" data-category="nails">
+          <div class="card-media">
+            <span class="card-tag ">Couture</span>
+            <img src="assets/images/s35.avif" alt="Haute Gel Extensions & Nail Art" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Nail Atelier</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Haute Gel Extensions &amp; Nail Art</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 90 mins
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Custom sculpted extensions with mirror chrome sheens, hand-painted minimalist botanical motifs, or delicate champagne gold French foils.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Low-Odor Hypoallergenic Gel Formulas</li>
+            <li>Hand-Painted Bespoke Nail Art</li>
+            <li>Cuticle Nourishment Oil Seal</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹2,600+</div>
+              <a href="booking.html?service=Haute%20Gel%20Extensions%20&%20Nail%20Art&amp;category=nails" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="nails" data-category="nails">
+          <div class="card-media">
+            <span class="card-tag ">Relaxation</span>
+            <img src="assets/images/s17.avif" alt="Botanical Manicure & Pedicure Ritual" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Nail Atelier</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Botanical Manicure &amp; Pedicure Ritual</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 80 mins
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Warm mineral soak, Himalayan pink salt exfoliation, deep cuticle conditioning, whipped shea butter massage, and durable high-shine polish.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Autoclave Sterilized Tools Unsealed In View</li>
+            <li>Himalayan Salt &amp; Rose Exfoliation</li>
+            <li>Extended Hand &amp; Calf Pressure Massage</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹2,200+</div>
+              <a href="booking.html?service=Botanical%20Manicure%20&%20Pedicure%20Ritual&amp;category=nails" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="grooming" data-category="grooming">
+          <div class="card-media">
+            <span class="card-tag ">Precision</span>
+            <img src="assets/images/s31.avif" alt="Brow Architecture & Precision Shaping" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Grooming &amp; Body</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Brow Architecture &amp; Precision Shaping</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 45 mins
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Facial harmony caliper measurement, organic cotton threading, aloe brow tinting, and gentle low-temperature peelable waxes safe for sensitive skin.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Golden Ratio Facial Mapping</li>
+            <li>Organic Aloe Vera Post-Care Gel</li>
+            <li>Custom Brow Tinting Shade Matching</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹600+</div>
+              <a href="booking.html?service=Brow%20Architecture%20&%20Precision%20Shaping&amp;category=grooming" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="grooming" data-category="grooming">
+          <div class="card-media">
+            <span class="card-tag ">Body Care</span>
+            <img src="assets/images/s2.avif" alt="Velvet Rose & Coffee Body Polishing" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="eyebrow " style="font-size:0.68rem; margin-bottom:0.4rem;">Grooming &amp; Body</p>
+            <h3 style="margin-top:0.2rem; margin-bottom:0.45rem; font-size:1.35rem; line-height:1.25;">Velvet Rose &amp; Coffee Body Polishing</h3>
+            <p class="card-duration" style="margin-bottom:0.9rem;">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:inline-block; vertical-align:middle; margin-right:4px;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Duration: 90 mins
+            </p>
+            <p style="font-size:0.9rem; color:var(--silver); line-height:1.7; flex:1; margin-bottom:1.25rem;">Full-body artisanal walnut, rosehip and roasted Arabica coffee exfoliation followed by an ultra-nourishing warm sweet almond oil hydration cocoon.</p>
+            <ul class="card-features" aria-label="Key Highlights">
+            <li>Full Body Micro-Grain Exfoliation</li>
+            <li>Aromatherapeutic Warm Shower Rinse</li>
+            <li>Deep Hydration Botanical Oil Glaze</li>
+            </ul>
+            <div class="card-foot">
+              <div class="card-price">₹4,200+</div>
+              <a href="booking.html?service=Velvet%20Rose%20&%20Coffee%20Body%20Polishing&amp;category=grooming" class="btn btn-primary" style="padding:0.6rem 1.3rem; font-size:0.7rem;">
+                Reserve Session
+              </a>
+            </div>
+          </div>
+        </article>
+      
+      <div id="svc-noresults" style="display:none; text-align:center; padding:4.5rem 1rem;" aria-live="polite">
+        <div style="font-size:2rem; color:var(--amethyst); margin-bottom:1rem;">✦</div>
+        <p
+          style="font-family:var(--font-serif); font-size:1.6rem; color:var(--lavender); font-style:italic; margin-bottom:0.6rem;">
+          No services matched your search.</p>
+        <p style="color:var(--silver); font-size:0.9rem; margin-bottom:1.75rem; line-height:1.7;">Try a different
+          keyword, or browse all categories to discover our full range.</p>
+        <button class="btn btn-ghost" id="svc-clear">Clear Search &amp; Filters</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="divider"><span class="divider-mark">◆</span></div>
+
+  <!-- ATELIER COMMITMENTS -->
+  <section class="sect bg-darker" aria-label="Our commitment to craft">
+    <div class="wrap">
+      <div class="sect-head center reveal">
+        <p class="eyebrow">Our Commitment</p>
+        <h2>Every Service, <em>a Ritual</em></h2>
+        <p style="max-width:500px; margin:0 auto; color:var(--silver); line-height:1.8;">The CURALOR philosophy places
+          your wellbeing above all else — in every product chosen, every technique applied.</p>
+      </div>
+      <div class="standards-grid reveal">
+        <div
+          style="text-align:center; padding:2.25rem 1.75rem; border:1px solid var(--border); border-radius:4px; background:rgba(255,255,255,0.018);">
+          <div style="font-size:1.5rem; margin-bottom:0.85rem; color:var(--amethyst);">✦</div>
+          <h4 style="font-family:var(--font-serif); font-size:1.15rem; font-weight:500; margin-bottom:0.6rem;">Certified
+            Practitioners</h4>
+          <p style="font-size:0.875rem; color:var(--silver); line-height:1.75;">Every artist holds international
+            certification and practises continued education across craft disciplines.</p>
+        </div>
+        <div
+          style="text-align:center; padding:2.25rem 1.75rem; border:1px solid var(--border); border-radius:4px; background:rgba(255,255,255,0.018);">
+          <div style="font-size:1.5rem; margin-bottom:0.85rem; color:var(--amethyst);">✦</div>
+          <h4 style="font-family:var(--font-serif); font-size:1.15rem; font-weight:500; margin-bottom:0.6rem;">
+            Considered Formulations</h4>
+          <p style="font-size:0.875rem; color:var(--silver); line-height:1.75;">We source from couture-grade product
+            houses — Kérastase, Oribe, La Mer, Biologique Recherche.</p>
+        </div>
+        <div
+          style="text-align:center; padding:2.25rem 1.75rem; border:1px solid var(--border); border-radius:4px; background:rgba(255,255,255,0.018);">
+          <div style="font-size:1.5rem; margin-bottom:0.85rem; color:var(--amethyst);">✦</div>
+          <h4 style="font-family:var(--font-serif); font-size:1.15rem; font-weight:500; margin-bottom:0.6rem;">Bespoke
+            Consultations</h4>
+          <p style="font-size:0.875rem; color:var(--silver); line-height:1.75;">Every appointment begins with a
+            considered consultation — your vision, your lifestyle, your unique needs.</p>
+        </div>
+        <div
+          style="text-align:center; padding:2.25rem 1.75rem; border:1px solid var(--border); border-radius:4px; background:rgba(255,255,255,0.018);">
+          <div style="font-size:1.5rem; margin-bottom:0.85rem; color:var(--amethyst);">✦</div>
+          <h4 style="font-family:var(--font-serif); font-size:1.15rem; font-weight:500; margin-bottom:0.6rem;">Strict
+            Hygiene Standards</h4>
+          <p style="font-size:0.875rem; color:var(--silver); line-height:1.75;">Clinical-grade sterilisation protocols
+            and single-use consumables are non-negotiable at CURALOR.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMAGE BAND -->
+  <div class="img-band reveal" aria-hidden="true">
+    <img src="assets/images/s16.avif"
+      alt="CURALOR atelier interior — warm lighting and precision craft">
+    <div class="img-band-overlay"></div>
+    <div class="img-band-text">
+      <p class="eyebrow chartreuse">The CURALOR Promise</p>
+      <h3 style="font-size:clamp(1.5rem, 2.8vw, 2.25rem); font-weight:300;">"Beauty is not adornment — it is the
+        confidence of knowing you are entirely yourself."</h3>
+    </div>
+  </div>
+
+  <!-- CTA BAND -->
+  <div class="cta-band reveal" aria-label="Consultation call to action">
+    <div class="wrap">
+      <p class="eyebrow chartreuse" style="margin-bottom:0.5rem;">Complimentary Consultation</p>
+      <h2 style="margin-bottom:1rem;">Not Sure Where to <em>Begin?</em></h2>
+      <p style="color:var(--silver); max-width:540px; margin:0 auto 2rem; line-height:1.8;">Book a private 20-minute
+        consultation with a CURALOR specialist — no commitment, no charge. We'll help you build the perfect treatment
+        journey.</p>
+      <div class="cta-btns">
+        <a href="booking.html" class="btn btn-primary">Request Free Consultation</a>
+        <a href="contact.html" class="btn btn-ghost">Speak to the Atelier</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">CURALOR</div>
+          <div class="footer-brand-tag">Luxury Beauty Atelier</div>
+          <p
+            style="font-family:var(--font-serif); font-style:italic; font-size:1rem; color:var(--lavender); margin-bottom:1rem;">
+            "The Art of Feeling Unmistakably You."</p>
+          <p style="font-size:0.88rem; max-width:300px; line-height:1.75;">An exclusive beauty atelier offering
+            considered personal care, certified aesthetics, and couture styling — Bengaluru.</p>
+        </div>
+        <div>
+          <div class="footer-col-head">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About CURALOR</a></li>
+            <li><a href="services.html">Services Directory</a></li>
+            <li><a href="bridal.html">Bridal Suite</a></li>
+            <li><a href="gallery.html">Portfolio Lookbook</a></li>
+            <li><a href="team.html">Our Artists</a></li>
+            <li><a href="offers.html">Offers &amp; Packages</a></li>
+            <li><a href="faq.html">FAQs &amp; Policies</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-head">Services</div>
+          <ul class="footer-links">
+            <li><a href="services.html">Architectural Haircut</a></li>
+            <li><a href="services.html">Editorial Balayage</a></li>
+            <li><a href="services.html">Hydra-Infusion Facial</a></li>
+            <li><a href="bridal.html">Bridal Master Artistry</a></li>
+            <li><a href="services.html">Haute Nail Art</a></li>
+            <li><a href="booking.html">Private Consultation</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-head">Atelier</div>
+          <div class="footer-info">
+            <div class="footer-info-item">
+              <div class="footer-info-label">Address</div>
+              <span data-cfg="address">Pavilion 4, The Royal Crescent, Lavelle Road, Bengaluru – 560001</span>
+            </div>
+            <div class="footer-info-item">
+              <div class="footer-info-label">Hours</div>
+              <span data-cfg="hours-wd">Tue–Sat: 10:00 AM – 8:00 PM</span><br>
+              <span data-cfg="hours-we">Sun: 11:00 AM – 7:00 PM</span><br>
+              <span data-cfg="hours-cl" style="color:var(--chartreuse);">Mon: Studio Closed</span>
+            </div>
+            <div class="footer-info-item">
+              <div class="footer-info-label">Concierge</div>
+              <a href="tel:+919876543210" data-cfg="phone">+91 98765 43210</a><br>
+              <a href="mailto:concierge@curalor.com" data-cfg="email">concierge@curalor.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; <span class="js-year">2026</span> CURALOR Beauty Atelier. All rights reserved.</div>
+        <div class="footer-legal">
+          <a href="faq.html">Policies</a>
+          <a href="faq.html">Hygiene Code</a>
+          <a href="contact.html">Directions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <button class="btt" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <!-- SCRIPTS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/jquery-interactions.js"></script>
+  <script src="assets/js/services.js"></script>
+</body>
+
+</html>
